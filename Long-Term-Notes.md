@@ -2,7 +2,7 @@
 Long-term notes are used for consideration for to-do tasks that could help further the development of the project. 
 
 * Identify two modules in the project and change the public and private function names according to the convention of this project 
-  * *Manual* implementation of the dependency graph -> reference dependence_graph.pptx to model two modules
+  * *Manual* implementation of the dependency graph -> reference [dependence_graph.pptx](https://github.com/AVanDeBrook/c-dependecy-graph/blob/master/files_for_reference/dependence_graph.pptx) to model two modules
   * Generate the call and caller graphs with new function names
   * Read the individual dot files of the call graphs and *manually* pick up the needed lines for edges to produce the dependency graph.
   * Discuss the format of the generated graph
