@@ -6,6 +6,7 @@
 * Notes
   * [Long Term Notes](https://github.com/AVanDeBrook/c-dependecy-graph/wiki/Long-Term-Notes)
   * [The DOT Language Notes](https://github.com/AVanDeBrook/c-dependency-graph/wiki/The-DOT-Language-Notes)
+  * [Useful Links](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Useful-Links)
 * Tools
   * [Graphviz Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Graphviz-Installation)
   * [Doxygen Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Doxygen-Installation)
