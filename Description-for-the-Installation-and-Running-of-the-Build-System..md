@@ -4,3 +4,4 @@ Build System Includes:
 * foxconda
 * waf drivers might be needed (double check)
 * [GraphViz Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Graphviz-Installation)
+* [Doxygen Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Doxygen-Installation)
