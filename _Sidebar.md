@@ -1,7 +1,7 @@
 * Engineering Notebooks
   * [Aaron Van De Brook](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Engineering-Notebook----Aaron-Van-De-Brook)
   * [Samantha Shultz](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Engineering-Notebook----Samantha-Shultz)
-  * [Corrina Del Greco](https://duckduckgo.com/)
+  * [Corrina Del Greco](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Engineering-Notebook----Corrina-Del-Greco)
   * [Luis Mora](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Engineering-Notebook----Luis-Mora)
 * Notes
   * [Long Term Notes](https://github.com/AVanDeBrook/c-dependecy-graph/wiki/Long-Term-Notes)
