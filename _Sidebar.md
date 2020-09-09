@@ -1,5 +1,5 @@
 * Engineering Notebooks
-  * [Aaron Van De Brook](https://duckduckgo.com/)
+  * [Aaron Van De Brook](https://www.linkedin.com/in/aaron-van-de-brook-17953116a)
   * [Samantha Shultz](https://duckduckgo.com/)
   * [Corrina Del Greco](https://duckduckgo.com/)
   * [Luis Mora](https://duckduckgo.com/)
