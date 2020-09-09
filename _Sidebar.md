@@ -5,7 +5,6 @@
   * [Luis Mora](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Luis's-Engineering-Notebook)
 * Notes
   * [Long Term Notes](https://github.com/AVanDeBrook/c-dependecy-graph/wiki/Long-Term-Notes)
-  * [The DOT Language grammar page](https://www.graphviz.org/doc/info/lang.html)
   * [The DOT Language Notes](https://github.com/AVanDeBrook/c-dependency-graph/wiki/The-DOT-Language-Notes)
   * [Extra Information on drawing graphs with DOT](https://www.graphviz.org/pdf/dotguide.pdf)
 * Tools
