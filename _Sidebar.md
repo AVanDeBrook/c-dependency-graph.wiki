@@ -7,3 +7,6 @@
   * [Long Term Notes](https://github.com/AVanDeBrook/c-dependecy-graph/wiki/Long-Term-Notes)
   * [The DOT Language grammar page](https://www.graphviz.org/doc/info/lang.html)
   * [Extra Information on drawing graphs with DOT](https://www.graphviz.org/pdf/dotguide.pdf)
+* Tools
+  * [Graphviz Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Graphviz-Installation)
+  * [Doxygen Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Doxygen-Installation)
