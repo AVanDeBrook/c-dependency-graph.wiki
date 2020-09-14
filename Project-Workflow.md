@@ -2,9 +2,13 @@
 The master branch will rarely be directly committed to. Generally we should use branches to work on each story card/issue. Once the necessary changes have been made, create a Pull Request so the changes can be reviewed, fixed, and/or merged.
 
 # Example Process
-* Update your local branch and create a new one for the story card you are working on:
+* Update your local branch so that you have the most recent project code (git pull) and create a new branch (git checkout) for the story card you are working on:
 ```bash
 $ git pull && git checkout -b <branch-name>
+```
+For this project, we'll use the branch naming convention lastname-storynumber. So for example:
+```bash
+$ git pull && git checkout -b delgreco-6
 ```
 
 * Make and stage your changes (stage often to prevent data loss, commit when your code is working)
