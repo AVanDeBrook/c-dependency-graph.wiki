@@ -7,7 +7,11 @@
   * [Long Term Notes](https://github.com/AVanDeBrook/c-dependecy-graph/wiki/Long-Term-Notes)
   * [The DOT Language Notes](https://github.com/AVanDeBrook/c-dependency-graph/wiki/The-DOT-Language-Notes)
   * [Useful Links](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Useful-Links)
-* Tools
+* Design
+  * [Program Flow](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Program-Flow-Design)
+* Workflow
+  * [Git Workflow](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Project-Workflow)
+* [Tools](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Description-for-the-Installation-and-Running-of-the-Build-System)
   * [Graphviz Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Graphviz-Installation)
   * [Doxygen Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Doxygen-Installation)
   * [Build System Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Description-for-the-Installation-and-Running-of-the-Build-System)
