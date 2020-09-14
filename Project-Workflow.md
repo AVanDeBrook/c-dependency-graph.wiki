@@ -6,7 +6,7 @@ The master branch will rarely be directly committed to. Generally we should use 
 ```bash
 $ git pull && git checkout -b <branch-name>
 ```
-For this project, we'll use the branch naming convention lastname-storynumber. So for example:
+For this project, we'll use the branch naming convention lastname-storynumber. For example:
 ```bash
 $ git pull && git checkout -b delgreco-6
 ```
