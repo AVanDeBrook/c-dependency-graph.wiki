@@ -20,4 +20,4 @@ The parser can only receive one string at a time, hence the usage of the Manager
 ### Graph Manipulator
 The graph manipulator requires all of the graph objects at once. It removes connections within a graph object and adds connections between functions in separate modules (not functions inside the module).
 
-### 
+To be added to this page later: The Graph, Modules, and Nodes are contained in Object-Oriented style.
