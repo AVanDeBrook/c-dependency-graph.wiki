@@ -1,6 +1,11 @@
-TODO: Complete by the end of the week (09/08/20)
-Build System Includes:
+# Build System
+
 * foxBMS or phxBMS
-* foxconda
+* [Foxconda3](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Foxconda-3-Installation-Guide)
 * [GraphViz Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Graphviz-Installation)
 * [Doxygen Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Doxygen-Installation)
+
+# Project Software Dependencies
+
+* [Gradle](https://gradle.org/releases/)
+* [OpenJDK](https://adoptopenjdk.net/?variant=openjdk14&jvmVariant=hotspot)
