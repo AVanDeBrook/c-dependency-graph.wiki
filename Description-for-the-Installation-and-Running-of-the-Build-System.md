@@ -5,8 +5,7 @@
 * [GraphViz Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Graphviz-Installation)
 * [Doxygen Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Doxygen-Installation)
 
-# Project Software Dependencies
-
+# Project Software Tools
 * [Gradle](https://gradle.org/releases/)
 * [OpenJDK](https://adoptopenjdk.net/?variant=openjdk14&jvmVariant=hotspot)
 * [VScode](https://code.visualstudio.com/)
