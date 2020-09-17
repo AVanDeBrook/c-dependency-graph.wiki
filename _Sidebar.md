@@ -15,6 +15,7 @@
   * [Graphviz Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Graphviz-Installation)
   * [Doxygen Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Doxygen-Installation)
   * [Foxconda3 Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Foxconda-3-Installation-Guide)
+  * [Running Waf Guide](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Waf-Guide)
 
 * Meetings
   * [Notes]()
