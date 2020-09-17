@@ -16,7 +16,7 @@
   * [Doxygen Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Doxygen-Installation)
   * [Foxconda3 Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Foxconda-3-Installation-Guide)
   * [Running Waf Guide](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Waf-Guide)
-
+  * [Gradle Installation w/ Eclipse](https://github.com/AVanDeBrook/c-dependency-graph/wiki/How-to-Configure-Gradle-on-Eclipse)
 * Meetings
   * [Notes]()
   * [Recordings](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Meeting-Recordings)
