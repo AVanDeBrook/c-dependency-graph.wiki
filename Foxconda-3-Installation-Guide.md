@@ -13,6 +13,7 @@ The software toolchain needed for this project is contained within a Python dist
     * Install for `Just Me`
     * Select Destination Folder
       > Make sure the installation directory is `C:\foxconda3`
+
       > Do not install foxconda into a directory containing whitespace
     * Unselect `Register Anaconda as my default Python 3.6`
     * Do not add Anaconda to PATH environment variable  
