@@ -14,6 +14,7 @@
 * [Tools](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Description-for-the-Installation-and-Running-of-the-Build-System)
   * [Graphviz Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Graphviz-Installation)
   * [Doxygen Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Doxygen-Installation)
+  * [Foxconda3 Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Foxconda-3-Installation-Guide)
   * [Build System Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Description-for-the-Installation-and-Running-of-the-Build-System)
 * Meetings
   * [Notes]()
