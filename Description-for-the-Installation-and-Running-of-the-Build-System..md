@@ -9,3 +9,5 @@
 
 * [Gradle](https://gradle.org/releases/)
 * [OpenJDK](https://adoptopenjdk.net/?variant=openjdk14&jvmVariant=hotspot)
+* [VScode](https://code.visualstudio.com/)
+* [Eclipse](https://www.eclipse.org/eclipseide/)
