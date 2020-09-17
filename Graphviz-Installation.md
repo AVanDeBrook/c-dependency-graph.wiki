@@ -25,3 +25,9 @@ dot - graphviz version 2.38.0 (20140413.2041)
 ```
 
 I would also recommend running `dot --help` to familiarize yourself with some of it's options.
+
+# Generating Images from dot graphs
+The following command works well for generating an image from a dot graph file:
+```
+dot -Tpng -o graph.png <dot file name>
+```
