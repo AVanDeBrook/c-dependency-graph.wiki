@@ -33,6 +33,6 @@ $ git push -u origin <branch-name>
 
 ### Completing a Story
 * When you're finished, create a Pull Request on GitHub to have your changes reviewed and merged into the master branch.
-   * Two other team members must review and approve your Pull Request
+   * **Two other team members must review and approve your Pull Request**
    * Address any comments, fix your code (stage, commit, and push your changes)
    * When there's two approvals and you see it fit, you merge your own branch into the master branch
