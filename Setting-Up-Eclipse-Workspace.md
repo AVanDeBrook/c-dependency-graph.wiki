@@ -23,3 +23,5 @@ Note: To find that link, go to the GitHub page > click the _<> Code_ tab in the 
 * From that Zip, we want eclipse_c_code-style_linux-kernel.xml. Copy that to somewhere you can keep it and you can delete the Zip.
 * Eclipse > Window > Preferences > Java > Code Style > Formatter > Import... > eclipse_c_code-style_linux-kernel.xml > Open > Apply and Close
 * Eclipse > Window > Preferences > Editor > Save Actions > check Perform the selected actions on save > check format source code > leave Organize imports and Format all lines selected > Apply and Close
+
+Now instead of using Ctrl-Shift-F to format your code, it will format automatically whenever you save, plus unused imports will be removed.
