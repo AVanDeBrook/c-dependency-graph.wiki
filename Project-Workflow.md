@@ -30,6 +30,15 @@ $ git commit -m "<commit-message>"
 ```bash
 $ git push -u origin <branch-name>
 ```
+or just simply:
+```bash
+$ git push
+```
+
+* If the master branch has been updated since you first branched off of it to start your story, you can ensure your branch is up to date with this:
+```bash
+$ git pull origin master
+```
 
 ### Completing a Story
 * When you're finished, create a Pull Request on GitHub to have your changes reviewed and merged into the master branch.
