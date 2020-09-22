@@ -26,7 +26,7 @@ Note: To find that link, go to the GitHub page > click the _<> Code_ tab in the 
 
 Now instead of using Ctrl-Shift-F to format your code, it will format automatically in the Linux Kernel style whenever you save, plus unused imports will be removed.
 
-## Setting up Tortoise Git as a merge tool
+## Setting up Tortoise Git as a Merge Tool
 * [Download Tortoise Git](https://tortoisegit.org/download/)
 * Run in git bash:
 ```bash
