@@ -25,3 +25,18 @@ Note: To find that link, go to the GitHub page > click the _<> Code_ tab in the 
 * Eclipse > Window > Preferences > Editor > Save Actions > check Perform the selected actions on save > check format source code > leave Organize imports and Format all lines selected > Apply and Close
 
 Now instead of using Ctrl-Shift-F to format your code, it will format automatically in the Linux Kernel style whenever you save, plus unused imports will be removed.
+
+## Setting up Tortoise Git as a merge tool
+* [Download Tortoise Git](https://tortoisegit.org/download/)
+* Run in git bash:
+```bash
+git config --global mergetool.tortoisemerge.cmd '"C:/Program Files/TortoiseGit/bin/TortoiseGitMerge.exe" -base:"$BASE" -theirs:"$REMOTE" -mine:"$LOCAL" -merged:"$MERGED"'
+```
+as well as
+```bash
+git config merge.tool tortoisemerge
+```
+To open and use the tool to resolve merge conflicts:
+```bash
+git mergetool
+```
