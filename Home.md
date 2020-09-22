@@ -76,14 +76,134 @@ Test-driven development (TDD) has been used widely to improve the quality for so
 
 ***Section 3: Specific Requirements (!!!!!Fill in charts from word doc to put under each)***
 * **3.1 Functional Requirements**
+
+| No.      | FR1 |
+| ----- | ----------------- |
+| Statement      | The program shall return a statement informing the user of wrongly inputted file(s)       |
+| Source   | The Development Team        |
+| Dependency   | None        |
+| Conflicts   | None        |
+| Supporting Material   | Use Case Diagram        |
+| Evaluation Method   | By putting in a non-dot file        |
+| Revision History   | TBD        |
 * **3.2 Interface Requirements**
+
+| No.      | IR1 |
+| ----- | ----------------- |
+| Statement      | The user shall be able to use the program in its entirety through the command line interface       |
+| Source   | The Development Team        |
+| Dependency   | None        |
+| Conflicts   | None        |
+| Supporting Material   | Use Case Diagram        |
+| Evaluation Method   | By running the program        |
+| Revision History   | TBD        |
 * **3.3 Physical Environment Requirements**
+
+| No.      | PER1 |
+| ----- | ----------------- |
+| Statement      | The user shall run the program with Windows       |
+| Source   | The Development Team        |
+| Dependency   | All        |
+| Conflicts   | None        |
+| Supporting Material   | None        |
+| Evaluation Method   | By running the program        |
+| Revision History   | TBD        |
+
+| No.      | PER2 |
+| ----- | ----------------- |
+| Statement      | The user shall have a JDK of 14 or higher       |
+| Source   | The Development Team        |
+| Dependency   | All except PE1        |
+| Conflicts   | None        |
+| Supporting Material   | None        |
+| Evaluation Method   | By running the Java version        |
+| Revision History   | TBD        |
 * **3.4 User and Human Factors Requirements**
+
+| No.      | UHR1 |
+| ----- | ----------------- |
+| Statement      | The user shall be able to access the “help” menu through the command line       |
+| Source   | The Development Team        |
+| Dependency   | None        |
+| Conflicts   | None        |
+| Supporting Material   | None        |
+| Evaluation Method   | Run the argument in the command line        |
+| Revision History   | TBD        |
 * **3.5 Documentation Requirements**
+
+| No.      | DoR1 |
+| ----- | ----------------- |
+| Statement      | The programmers shall write a Javadoc        |
+| Source   | The Development Team        |
+| Dependency   | None        |
+| Conflicts   | None        |
+| Supporting Material   | None        |
+| Evaluation Method   | View generated documentation        |
+| Revision History   | TBD        |
 * **3.6 Data Requirements**
+
+| No.      | DR1 |
+| ----- | ----------------- |
+| Statement      | The programmers shall have a general knowledge of tree data structures       |
+| Source   | The Development Team        |
+| Dependency   | None        |
+| Conflicts   | None        |
+| Supporting Material   | None        |
+| Evaluation Method   | Syntactically correct dot files        |
+| Revision History   | TBD        |
 * **3.7 Resource Requirements**
+
+| No.      | RR1 |
+| ----- | ----------------- |
+| Statement      | The programmers shall package the end project into a Java archive (JAR)       |
+| Source   | The Development Team        |
+| Dependency   | None        |
+| Conflicts   | None        |
+| Supporting Material   | None        |
+| Evaluation Method   | Running the program without having to download/install any external programs        |
+| Revision History   | TBD        |
 * **3.8 Security Requirements**
+
+| No.      | SR1 |
+| ----- | ----------------- |
+| Statement      | The program shall log file accesses       |
+| Source   | The Development Team        |
+| Dependency   | None        |
+| Conflicts   | None        |
+| Supporting Material   | Use Case Diagram        |
+| Evaluation Method   | Run program, read standard output        |
+| Revision History   | TBD        |
+
+| No.      | SR2 |
+| ----- | ----------------- |
+| Statement      | The Development Team shall close all open file buffers when they are not using them       |
+| Source   | The Development Team        |
+| Dependency   | None        |
+| Conflicts   | None        |
+| Supporting Material   | None        |
+| Evaluation Method   | Check the code        |
+| Revision History   | TBD        |
 * **3.9 Quality Assurance Requirements**
+
+| No.      | QA1 |
+| ----- | ----------------- |
+| Statement      | The system shall detect and isolate incorrect file(s) and/or directory/directories       |
+| Source   | The Development Team        |
+| Dependency   | None        |
+| Conflicts   | None        |
+| Supporting Material   | None        |
+| Evaluation Method   | Run program with faulty file(s)        |
+| Revision History   | TBD        |
+
+| No.      | QA2 |
+| ----- | ----------------- |
+| Statement      | The programmers shall not hardcode file paths       |
+| Source   | The Development Team        |
+| Dependency   | None        |
+| Conflicts   | None        |
+| Supporting Material   | None        |
+| Evaluation Method   | Run program on several different computers        |
+| Revision History   | TBD        |
 
 ***Section 4: Supporting Material***
 * **!!!!!Here is where you put all your analysis work from which you derived the above requirements. It may include UML or other diagrams, notes, memos, etc.)**
