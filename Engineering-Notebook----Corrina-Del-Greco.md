@@ -2,7 +2,8 @@
 
 ### 9/22/2020
 * Helped Sam pull the changes that I made to the master branch into her PR branch
-* Encountered merge conflicts
+   * Encountered merge conflicts
+   * Set up merge tool
 * Updated wiki page [Setting Up Dev Environment](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Setting-Up-Dev-Environment) to include steps to set up to Tortoise Git as a merge tool to
 * Helped with Reader (story card #11) - add checks for invalid file/directory
 * Met with team to work on SRS
