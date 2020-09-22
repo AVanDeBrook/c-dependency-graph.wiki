@@ -77,7 +77,6 @@ Test-driven development (TDD) has been used widely to improve the quality for so
 ***Section 3: Specific Requirements (!!!!!Fill in charts from word doc to put under each)***
 * **3.1 Functional Requirements**
 * **3.2 Interface Requirements**
-  * This program does not have any Interface Requirements because there are no interfaces in the scope of the project at this time
 * **3.3 Physical Environment Requirements**
 * **3.4 User and Human Factors Requirements**
 * **3.5 Documentation Requirements**
