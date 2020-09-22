@@ -19,7 +19,7 @@ Test-driven development (TDD) has been used widely to improve the quality for so
 ### Dependency Graph
 ### CS490, Fall 2020
 
-**_Team Name:_ !!!!!your team name here** 
+**_Team Name:_ The Configurators** 
 
 ***Team Members:***
 * **Corrina Del Greco**
@@ -54,22 +54,21 @@ Test-driven development (TDD) has been used widely to improve the quality for so
 * **System to be Produced**
   * A system that has the capability to create visual representations of the dependencies between modules to reduce the amount of work necessary to mock functions. The system shall generate dependency graphs based on Graphviz dot file(s).
 * **Applicable Standards**
-  * !!!!!You do not have to repeat the standards included in the project plan. Instead, cite any standards that are specific to the system requirements.
+  * Open JDK must be 14 or later
+  * Must run with Windows
 * **Definitions, Acronyms, and Abbreviations**
   * !!!!!Include any that are needed to read this document or "none" if document is self-explanatory and no acronyms or abbreviations will be used
 
 ***Section 2: Product Overview***
 * **Assumptions**
-  * The user will provide applicable dot file(s)
-  * The user provides only necessary file(s) for the dependency graphs
-  * !!!!!
+  * The user has generated the Doxygen dot file(s)
+  * The user will run with Windows
 * **Stakeholders**
-  * Jianhua Liu
-  * Ilhan Akbas
-  * Shafagh Jafer
-  * !!!!!A stakeholder is anyone who has an interest in the system to be developed. For example, the customer, the various classes of users, applicable regulatory agencies, ... List each category of stakeholder and give a phrase or a sentence to describe their interest or concerns
+  * Jianhua Liu (Customer) - Wants to clean up personal research code, and plans to use this program to help with that
+  * Ilhan Akbas (Senior Management) - Comes from a professor standpoint, wants success of group
+  * Shafagh Jafer (Senior Management) - Comes from a professor standpoint, wants success of group
 * **Event Table**
-  * !!!!!Look @ Word doc to finish table and create img to put in here
+  * 
 * **Use Case Diagram**
   * !!!!!Look @ Word doc to finish table and create img to put in here
 * **Use Case Descriptions**
@@ -78,6 +77,7 @@ Test-driven development (TDD) has been used widely to improve the quality for so
 ***Section 3: Specific Requirements (!!!!!Fill in charts from word doc to put under each)***
 * **3.1 Functional Requirements**
 * **3.2 Interface Requirements**
+  * This program does not have any Interface Requirements because there are no interfaces in the scope of the project at this time
 * **3.3 Physical Environment Requirements**
 * **3.4 User and Human Factors Requirements**
 * **3.5 Documentation Requirements**
