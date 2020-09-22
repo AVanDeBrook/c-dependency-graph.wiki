@@ -11,7 +11,7 @@
   * [Program Flow](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Program-Flow-Design)
 * Workflow
   * [Git Workflow](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Project-Workflow)
-  * [Setting Up Eclipse](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Setting-Up-Eclipse-Workspace)
+  * [Setting Up Dev Environment](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Setting-Up-Dev-Environment)
 * [Tools](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Description-for-the-Installation-and-Running-of-the-Build-System)
   * [Graphviz Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Graphviz-Installation)
   * [Doxygen Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Doxygen-Installation)
