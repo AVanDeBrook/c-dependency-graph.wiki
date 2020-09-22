@@ -1,20 +1,30 @@
 # Engineering Notebook -- Corrina Del Greco
 
 ### 9/22/2020
-* Helped Sam pull changes I made to the master branch into her PR branch.
-* Encountered merge conflicts. Set up Tortoise Git as a merge tool.
-   * [Download Tortoise Git](https://tortoisegit.org/download/)
-   * Run in git bash:
-```bash
-git config --global mergetool.tortoisemerge.cmd '"C:/Program Files/TortoiseGit/bin/TortoiseGitMerge.exe" -base:"$BASE" -theirs:"$REMOTE" -mine:"$LOCAL" -merged:"$MERGED"'
-```
-```bash
-git config merge.tool tortoisemerge
-```
-   * (to open and use the tool to resolve merge conflicts)
-```bash
-git mergetool
-```
-* Helped with Reader story card (#11) - add checks for invalid file/directory
-* Team met to work on SRS
+* Helped Sam pull the changes that I made to the master branch into her PR branch
+* Encountered merge conflicts
+* Added steps to set up to Tortoise Git as a merge tool to wiki page [Setting Up Dev Environment](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Setting-Up-Dev-Environment)
+* Helped with Reader (story card #11) - add checks for invalid file/directory
+* Met with team to work on SRS
 
+### 9/??/2020
+* Wrote wiki page [Setting Up Eclipse Workspace](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Setting-Up-Eclipse-Workspace)
+
+### 9/17/2020
+* Fixed previous PR
+   * [Pull Request for Hotfix](https://github.com/AVanDeBrook/c-dependency-graph/pull/24)
+   * Removed instances of Manager in the other classes that were leftover from refactoring
+
+### 9/15/2020
+* Completed story card #9, Manager
+   * [Pull request for story card #9](https://github.com/AVanDeBrook/c-dependency-graph/pull/20/files)
+   * Created skeleton code based on [program design flow](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Program-Flow-Design)
+   * Created method stubs for future stories to know what the expected input and output is
+   * Refactored my code
+      * Originally had the helper classes (Reader, Parser, Manipulator, etc) creating instances of the Manager class so they could call a provideXXX() method to give the Manager their result (the thinking behind this was the design: the Manager serves as an intermediary and the classes do not share data)
+      * Decided that ^ was ridiculous and instead properly used return types (had Manager call a method in the class to return the result).
+
+### 9/??/2020
+* Met with team to discuss program design and workflow
+   * Wrote wiki page [Program Flow Design](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Program-Flow-Design) to summarize our talk about program flow
+   * Updated wiki page [Project Workflow](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Project-Workflow) on Git to show review process and more Git commands
