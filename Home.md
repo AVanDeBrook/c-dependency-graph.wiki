@@ -68,7 +68,12 @@ Test-driven development (TDD) has been used widely to improve the quality for so
   * Ilhan Akbas (Senior Management) - Comes from a professor standpoint, wants success of group
   * Shafagh Jafer (Senior Management) - Comes from a professor standpoint, wants success of group
 * **Event Table**
-  * 
+
+| Event Name      | External Stimuli | External Responses     | Internal Data and State     |
+|    :----:   |    :----:   |    :----:   |    :----:   |
+| Gives a Single File      | Command line argument       | Produce dependency graph   | Single file passes to the reader class   |
+| Gives a Folder of Files   | Command line argument        | Produce dependency graph      | Name of directory passes to the reader class      |
+| Gives Wrong File(s)   | Command line argument        | Inform user of wrong file input      | Reader class will return back to Manager class      |
 * **Use Case Diagram**
   * !!!!!Look @ Word doc to finish table and create img to put in here
 * **Use Case Descriptions**
