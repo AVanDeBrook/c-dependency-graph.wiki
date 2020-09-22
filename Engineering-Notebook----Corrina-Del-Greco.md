@@ -3,17 +3,18 @@
 ### 9/22/2020
 * Helped Sam pull the changes that I made to the master branch into her PR branch
 * Encountered merge conflicts
-* Added steps to set up to Tortoise Git as a merge tool to wiki page [Setting Up Dev Environment](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Setting-Up-Dev-Environment)
+* Updated wiki page [Setting Up Dev Environment](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Setting-Up-Dev-Environment) to include steps to set up to Tortoise Git as a merge tool to
 * Helped with Reader (story card #11) - add checks for invalid file/directory
 * Met with team to work on SRS
 
 ### 9/??/2020
-* Wrote wiki page [Setting Up Eclipse Workspace](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Setting-Up-Eclipse-Workspace)
+* Wrote wiki page [Setting Up Dev Environment](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Setting-Up-Dev-Environment)
 
 ### 9/17/2020
 * Fixed previous PR
    * [Pull Request for Hotfix](https://github.com/AVanDeBrook/c-dependency-graph/pull/24)
    * Removed instances of Manager in the other classes that were leftover from refactoring
+* Helped with Reader (story card #11)
 
 ### 9/15/2020
 * Completed story card #9, Manager
