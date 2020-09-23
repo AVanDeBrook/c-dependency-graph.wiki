@@ -35,7 +35,7 @@
 
 ***Section 1: Introduction***
 * **System to be Produced**
-  * A system that has the capability to create visual representations of the dependencies between modules to reduce the amount of work necessary to mock functions. The system shall generate dependency graphs based on Graphviz dot file(s).
+  * A system that has the capability to create visual representations of the dependencies between modules to reduce the amount of work necessary to refactor modules. The system shall generate dependency graphs based on Graphviz dot file(s).
 * **Applicable Standards**
   * Open JDK must be 14 or later
   * Must run with Windows
