@@ -3,6 +3,8 @@
   * [Samantha Shultz](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Engineering-Notebook----Samantha-Shultz)
   * [Corrina Del Greco](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Engineering-Notebook----Corrina-Del-Greco)
   * [Luis Mora](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Engineering-Notebook----Luis-Mora)
+* Documentation
+  * [SRS Document](https://github.com/AVanDeBrook/c-dependency-graph/wiki/SRS-Document)
 * Notes
   * [Long Term Notes](https://github.com/AVanDeBrook/c-dependecy-graph/wiki/Long-Term-Notes)
   * [The DOT Language Notes](https://github.com/AVanDeBrook/c-dependency-graph/wiki/The-DOT-Language-Notes)
