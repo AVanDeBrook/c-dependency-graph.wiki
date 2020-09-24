@@ -40,7 +40,10 @@
   * Open JDK must be 14 or later
   * Must run with Windows
 * **Definitions, Acronyms, and Abbreviations**
-  * !!!!!Include any that are needed to read this document or "none" if document is self-explanatory and no acronyms or abbreviations will be used
+  * JDK - Java Development Kit
+  * Doxygen - a documentation generator, a tool for writing software reference documentation
+  * Javadoc - a documentation generator for generating API documentation in HTML format from Java source code
+  * Hardcode - fix (data or parameters) in a program in such a way that they cannot be altered without modifying the program
 
 ***Section 2: Product Overview***
 * **Assumptions**
@@ -62,7 +65,7 @@
 * **Use Case Descriptions**
   * !!!!!Must finish above first
 
-***Section 3: Specific Requirements (!!!!!Fill in charts from word doc to put under each)***
+***Section 3: Specific Requirements***
 * **3.1 Functional Requirements**
 
 | No.      | FR1 |
