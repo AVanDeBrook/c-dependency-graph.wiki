@@ -81,7 +81,7 @@
 | No.      | FR2 |
 | ----- | ----------------- |
 | Statement      | The program shall have a way of checking if a public function is really public       |
-| Source   | The Costumer        |
+| Source   | The Customer        |
 | Dependency   | None        |
 | Conflicts   | None        |
 | Supporting Material   | None        |
