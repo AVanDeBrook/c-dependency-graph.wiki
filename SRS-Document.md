@@ -77,6 +77,26 @@
 | Supporting Material   | Use Case Diagram        |
 | Evaluation Method   | By putting in a non-dot file        |
 | Revision History   | TBD        |
+
+| No.      | FR2 |
+| ----- | ----------------- |
+| Statement      | The program shall have a way of checking if a public function is really public       |
+| Source   | The Costumer        |
+| Dependency   | None        |
+| Conflicts   | None        |
+| Supporting Material   | None        |
+| Evaluation Method   | By running written program to search for public functions in a module         |
+| Revision History   | TBD        |
+
+| No.      | FR3 |
+| ----- | ----------------- |
+| Statement      | The program shall remove all global variables       |
+| Source   | The Costumer        |
+| Dependency   | None        |
+| Conflicts   | None        |
+| Supporting Material   | None        |
+| Evaluation Method   | By checking for the getter/setter functions         |
+| Revision History   | TBD        |
 * **3.2 Interface Requirements**
 
 | No.      | IR1 |
@@ -87,6 +107,16 @@
 | Conflicts   | None        |
 | Supporting Material   | Use Case Diagram        |
 | Evaluation Method   | By running the program        |
+| Revision History   | TBD        |
+
+| No.      | IR2 |
+| ----- | ----------------- |
+| Statement      | The program shall organize the functions listed in a module in a neat way       |
+| Source   | The Customer        |
+| Dependency   | None        |
+| Conflicts   | None        |
+| Supporting Material   | None        |
+| Evaluation Method   | By looking at printed modules and analyzing display        |
 | Revision History   | TBD        |
 * **3.3 Physical Environment Requirements**
 
