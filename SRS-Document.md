@@ -74,7 +74,7 @@
   * Use Case: The Parser creates graph objects from the file contents, the Graph Manipulator alters these objects to remove and add connections as needed.
   * Use Case: The final graph objects are provided to the Writer.
   * Use Case: The Writer writes a file which Dot can create a visual image of as output.
-  * See the [https://github.com/AVanDeBrook/c-dependency-graph/wiki/Program-Flow-Design](Program Flow) wiki for more.
+  * See the [Program Flow Design](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Program-Flow-Design) wiki for more.
 
 ### Section 3: Specific Requirements
 #### 3.1 Functional Requirements
