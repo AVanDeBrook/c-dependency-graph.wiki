@@ -11,62 +11,62 @@
 * **Aaron Van De Brook**
 
 ***Contents of this Document***
-* **Introduction** 
-  * System to be Produced
-  * Applicable Standards
-* **Definition, Acronyms, and Abbreviations**
-* **Product Overview**
-  * Assumptions
-  * Stakeholders
-  * Event Table
-  * Use Case Diagram
-  * Use Case Descriptions
-* **Specific Requirements**
-  * Functional Requirements
-  * Interface Requirements
-  * Physical Environment Requirements
-  * Users and Human Factors Requirements
-  * Documentation Requirements
-  * Data Requirements
-  * Resource Requirements
-  * Security Requirements
-  * Quality Assurance Requirements
-* **Supporting Material**
+* [**Introduction**](#section-1-introduction)
+  * [System to be Produced](#system-to-be-produced)
+  * [Applicable Standards](#applicable-standards)
+* [**Definitions, Acronyms, and Abbreviations**](#definitions-acronyms-and-abbreviations)
+* [**Product Overview**](#section-2-product-overview)
+  * [Assumptions](#assumptions)
+  * [Stakeholders](#stakeholders)
+  * [Event Table](#event-table)
+  * [Use Case Diagram](#use-case-diagram)
+  * [Use Case Descriptions](#use-case-descriptions)
+* [**Specific Requirements**](#section-3-specific-requirements)
+  * [Functional Requirements](#31-functional-requirements)
+  * [Interface Requirements](#32-interface-requirements)
+  * [Physical Environment Requirements](#33-physical-environment-requirements)
+  * [User and Human Factors Requirements](#34-user-and-human-factors-requirements)
+  * [Documentation Requirements](#35-documentation-requirements)
+  * [Data Requirements](#36-data-requirements)
+  * [Resource Requirements](#37-resource-requirements)
+  * [Security Requirements](#38-security-requirements)
+  * [Quality Assurance Requirements](#39-quality-assurance-requirements)
+* [**Supporting Material**](#section-4-supporting-material)
 
-***Section 1: Introduction***
-* **System to be Produced**
+### Section 1: Introduction
+#### System to be Produced
   * A system that has the capability to create visual representations of the dependencies between modules to reduce the amount of work necessary to refactor modules. The system shall generate dependency graphs based on Graphviz dot file(s).
-* **Applicable Standards**
+#### Applicable Standards
   * Open JDK must be 14 or later
   * Must run with Windows
-* **Definitions, Acronyms, and Abbreviations**
+### Definitions, Acronyms, and Abbreviations
   * JDK - Java Development Kit
   * Doxygen - a documentation generator, a tool for writing software reference documentation
   * Javadoc - a documentation generator for generating API documentation in HTML format from Java source code
   * Hardcode - fix (data or parameters) in a program in such a way that they cannot be altered without modifying the program
 
-***Section 2: Product Overview***
-* **Assumptions**
+### Section 2: Product Overview
+#### Assumptions
   * The user has generated the Doxygen dot file(s)
   * The user will run with Windows
-* **Stakeholders**
+#### Stakeholders
   * Jianhua Liu (Customer) - Wants to clean up personal research code, and plans to use this program to help with that
   * Ilhan Akbas (Senior Management) - Comes from a professor standpoint, wants success of group
   * Shafagh Jafer (Senior Management) - Comes from a professor standpoint, wants success of group
-* **Event Table**
+#### Event Table
 
 | Event Name      | External Stimuli | External Responses     | Internal Data and State     |
 |    :----:   |    :----:   |    :----:   |    :----:   |
 | Gives a Single File      | Command line argument       | Produce dependency graph   | Single file passes to the reader class   |
 | Gives a Folder of Files   | Command line argument        | Produce dependency graph      | Name of directory passes to the reader class      |
 | Gives Wrong File(s)   | Command line argument        | Inform user of wrong file input      | Reader class will return back to Manager class      |
-* **Use Case Diagram**
+#### Use Case Diagram
   * !!!!!Look @ Word doc to finish table and create img to put in here
-* **Use Case Descriptions**
+#### Use Case Descriptions
   * !!!!!Must finish above first
 
-***Section 3: Specific Requirements***
-* **3.1 Functional Requirements**
+### Section 3: Specific Requirements
+#### 3.1 Functional Requirements
 
 | No.      | FR1 |
 | ----- | ----------------- |
@@ -97,7 +97,8 @@
 | Supporting Material   | None        |
 | Evaluation Method   | By checking for the getter/setter functions         |
 | Revision History   | TBD        |
-* **3.2 Interface Requirements**
+
+#### 3.2 Interface Requirements
 
 | No.      | IR1 |
 | ----- | ----------------- |
@@ -118,7 +119,8 @@
 | Supporting Material   | None        |
 | Evaluation Method   | By looking at printed modules and analyzing display        |
 | Revision History   | TBD        |
-* **3.3 Physical Environment Requirements**
+
+#### 3.3 Physical Environment Requirements
 
 | No.      | PER1 |
 | ----- | ----------------- |
@@ -139,7 +141,8 @@
 | Supporting Material   | None        |
 | Evaluation Method   | By running the Java version        |
 | Revision History   | TBD        |
-* **3.4 User and Human Factors Requirements**
+
+#### 3.4 User and Human Factors Requirements
 
 | No.      | UHR1 |
 | ----- | ----------------- |
@@ -150,7 +153,8 @@
 | Supporting Material   | None        |
 | Evaluation Method   | Run the argument in the command line        |
 | Revision History   | TBD        |
-* **3.5 Documentation Requirements**
+
+#### 3.5 Documentation Requirements
 
 | No.      | DoR1 |
 | ----- | ----------------- |
@@ -161,7 +165,8 @@
 | Supporting Material   | None        |
 | Evaluation Method   | View generated documentation        |
 | Revision History   | TBD        |
-* **3.6 Data Requirements**
+
+#### 3.6 Data Requirements
 
 | No.      | DR1 |
 | ----- | ----------------- |
@@ -172,7 +177,8 @@
 | Supporting Material   | None        |
 | Evaluation Method   | Syntactically correct dot files        |
 | Revision History   | TBD        |
-* **3.7 Resource Requirements**
+
+#### 3.7 Resource Requirements
 
 | No.      | RR1 |
 | ----- | ----------------- |
@@ -183,7 +189,7 @@
 | Supporting Material   | None        |
 | Evaluation Method   | Running the program without having to download/install any external programs        |
 | Revision History   | TBD        |
-* **3.8 Security Requirements**
+#### 3.8 Security Requirements
 
 | No.      | SR1 |
 | ----- | ----------------- |
@@ -204,7 +210,8 @@
 | Supporting Material   | None        |
 | Evaluation Method   | Check the code        |
 | Revision History   | TBD        |
-* **3.9 Quality Assurance Requirements**
+
+#### 3.9 Quality Assurance Requirements
 
 | No.      | QA1 |
 | ----- | ----------------- |
@@ -226,7 +233,7 @@
 | Evaluation Method   | Run program on several different computers        |
 | Revision History   | TBD        |
 
-***Section 4: Supporting Material***
+### Section 4: Supporting Material
 * [Abstract Program Flowchart](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Abstract-Program-Flowchart)
   * Lays out the basic structure of the main method
   * Also, a good jumping off point for creating classes
