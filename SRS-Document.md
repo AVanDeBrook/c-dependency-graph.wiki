@@ -227,5 +227,16 @@
 | Revision History   | TBD        |
 
 ***Section 4: Supporting Material***
-* **!!!!!Here is where you put all your analysis work from which you derived the above requirements. It may include UML or other diagrams, notes, memos, etc.)**
+* [Abstract Program Flowchart](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Abstract-Program-Flowchart)
+  * Lays out the basic structure of the main method
+  * Also, a good jumping off point for creating classes
+* [Dot Language Notes](https://github.com/AVanDeBrook/c-dependency-graph/wiki/The-DOT-Language-Notes)
+ * Important for designing the parser and creating an example format for the graphs
+* [Parser Design](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Parser-Design)
+  * Lays out at least a basic design for the parser
+  * The parsers design will have an influence on the design of other classes such as Reader and Manipulator as well as the Manager
+  * Parser is complex and easy to screw up, so having a detailed and thorough design will prevent future pains
+* [Dot Language Notes](https://github.com/AVanDeBrook/c-dependency-graph/wiki/The-DOT-Language-Notes)
+  * Formal language definition of dot
+  * Influences the design of the parser and writer, both need to conform to dot's language specification
 
