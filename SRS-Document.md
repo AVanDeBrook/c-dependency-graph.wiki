@@ -61,9 +61,20 @@
 | Gives a Folder of Files   | Command line argument        | Produce dependency graph      | Name of directory passes to the reader class      |
 | Gives Wrong File(s)   | Command line argument        | Inform user of wrong file input      | Reader class will return back to Manager class      |
 #### Use Case Diagram
-  * !!!!!Look @ Word doc to finish table and create img to put in here
+![Use Case Diagram](https://github.com/AVanDeBrook/c-dependency-graph/blob/master/wiki/images/UseCaseDiagram.png)
 #### Use Case Descriptions
-  * !!!!!Must finish above first
+  * Notably, our program does not have a variety of actors, only the general user provides a value through the command line to the program.
+  * This command line argument provides either a single DOT file or a directory containing DOT files. Internally, these are manipulated into something that dot may create a desirable output image of.
+  * At a high level, program sequence can be viewed sequentially (predictably from one class to the next), but the Manager will serve as an intermediary between classes so that they do not pass data directly between the two. For readability purposes, the Use Case Diagram does not include this detail. Instead, the manager is only showed where plays a role in transforming the data for the next class.
+  * Use Case: User gives single file argument to program through command line. Configurator accepts this.
+  * Use Case: User gives directory argument to program through command line. Configurator accepts this.
+  * Use Case: Configurator gives a file path to the Reader.
+  * Use Case: Reader reads the dot file(s) at the file path and provides the file contents to the Manager.
+  * Use Case: The Manager feeds the file contents one by one to the Parser.
+  * Use Case: The Parser creates graph objects from the file contents, the Graph Manipulator alters these objects to remove and add connections as needed.
+  * Use Case: The final graph objects are provided to the Writer.
+  * Use Case: The Writer writes a file which Dot can create a visual image of as output.
+  * See the [https://github.com/AVanDeBrook/c-dependency-graph/wiki/Program-Flow-Design](Program Flow) wiki for more.
 
 ### Section 3: Specific Requirements
 #### 3.1 Functional Requirements
