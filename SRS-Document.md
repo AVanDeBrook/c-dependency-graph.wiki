@@ -231,7 +231,7 @@
   * Lays out the basic structure of the main method
   * Also, a good jumping off point for creating classes
 * [Dot Language Notes](https://github.com/AVanDeBrook/c-dependency-graph/wiki/The-DOT-Language-Notes)
- * Important for designing the parser and creating an example format for the graphs
+  * Important for designing the parser and creating an example format for the graphs
 * [Parser Design](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Parser-Design)
   * Lays out at least a basic design for the parser
   * The parsers design will have an influence on the design of other classes such as Reader and Manipulator as well as the Manager
