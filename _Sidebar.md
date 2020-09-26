@@ -2,6 +2,8 @@
   * [SRS Document](https://github.com/AVanDeBrook/c-dependency-graph/wiki/SRS-Document)
 * Design
   * [Program Flow](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Program-Flow-Design)
+  * [Abstract Program Flowchart](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Abstract-Program-Flowchart)
+  * [Parser Design](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Parser-Design)
 * Engineering Notebooks
   * [Aaron Van De Brook](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Engineering-Notebook----Aaron-Van-De-Brook)
   * [Samantha Shultz](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Engineering-Notebook----Samantha-Shultz)
