@@ -1,6 +1,6 @@
 * Documentation
   * [SRS Document](https://github.com/AVanDeBrook/c-dependency-graph/wiki/SRS-Document)
-  * [SDS Document](https://github.com/AVanDeBrook/c-dependency-graph/wiki/SDD)
+  * [SDS Document](https://github.com/AVanDeBrook/c-dependency-graph/wiki/SDS-Document)
 * Design
   * [Program Flow](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Program-Flow-Design)
   * [Abstract Program Flowchart](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Abstract-Program-Flowchart)
