@@ -11,8 +11,8 @@
 | 1.0      | 10.1.20      |
 
 ## ***Table of Contents***
-1. Introduction
-   - 1.1 Purpose and Scope
+[**1. Introduction**](#introduction)
+   - [**1.1 Purpose and Scope**](#purpose-and-scope)
    - 1.2 Project Executive Summary
      - 1.2.1 System Overview
      - 1.2.2 Design Constraints
@@ -79,6 +79,12 @@
 ## ***3. Human-Machine Interface***
   * Since there is no need for user input between the input and output stages of the program the user will interact with the program through the command-line. There will be a well-defined list and format of arguments that can be passed to and processed by the program, which are detailed below.
 ### 3.1 Inputs
+  * The user will input command line arguments to control the program. There are three main commands the system may process, but it can only process one at a time. The syntax for the usage would be:
+  * -h : help functions
+  * -s <filename> : option to process single file with the path to file provided as argument
+  * -d <directoryname> : option to process directory with path to directory provided
+  * A help function can be invoked by the system when the user inputs a -h command. The user can also provide a single input file or a single directory location following the command -s and -d respectively. The program processes these arguments, and if they exist and are valid, stores the location for the next class.
+
 ### 3.2 Outputs
   * The program will output a text file formatted according to the Dot language specification (see Appendix A), which will then be processed by the Dot program and converted into an image file with a graphical representation of the dependencies between graphs that were input.
 The generated image will conform to the following format:
@@ -107,10 +113,8 @@ The generated image will conform to the following format:
 | Writer      | The final collection of graph objects       | Objects   | File for Dot to create imae   | File    |
   * *”Objects” refers to developer created Java objects representing needed details of the graph
 
-
-
-
 ### 4.3 Internal Communications Detailed Design
+  * Communications between the modules within the system will be done through Java primitive types, built-in classes (such as Strings), and well-defined enumerators that will be defined within the specified module package (e.g. Configurator package, which contains the ConfigReturnType enumerator). Otherwise, communication from within modules will be to the user in standard out through Java’s built-in logging functions.
 
 ## ***5. External Interfaces***
   * The external interface, that is outside of the scope of the system and under development, is the graphical visualization program Dot. Dot is a program that takes in the text files (.dot) that will create the png image of the relationship between modules. 
@@ -121,8 +125,9 @@ The generated image will conform to the following format:
 Errors detected by the program will result in exceptions raised in their respective modules and handled by the main statement in the Manager module. If, for whatever reason, the error cannot be reconciled by the Manager, the user will be alerted of the error, be provided with any additional error information, and the program will exit.
 [Program Flowchart Here (?)]
 
-
 ## ***6. System Integrity Controls***
+
+## ***Appendix A: Dot Language Specification***
 
 
 
