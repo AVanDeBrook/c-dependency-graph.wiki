@@ -11,30 +11,35 @@
 | 1.0      | 10.1.20      |
 
 ## ***Table of Contents***
-[**1. Introduction**](#introduction)
-   - [**1.1 Purpose and Scope**](#purpose-and-scope)
-   - 1.2 Project Executive Summary
-     - 1.2.1 System Overview
-     - 1.2.2 Design Constraints
-     - 1.2.3 Future Contingencies
-   - 1.3 Document Organization
-   - 1.4 Project References
-   - 1.5 Glossary
-2. System Architecture 
-   - 2.1 System Hardware Architecture 
-   - 2.2 System Software Architecture
-   - 2.3 Internal Communications Architecture 
-3. Human-Machine Interface
-   - 3.1 Inputs
-   - 3.2 Outputs
-4. Detailed Design
-   - 4.1 Hardware Detailed Design
-   - 4.2 Software Detailed Design
-   - 4.3 Internal Communications Detailed Design
-5. External Interfaces
-   - 5.1 Interface Architecture
-   - 5.2 Interface Detailed Design
-6. System Integrity Controls
+[**1. Introduction**](#1-introduction)
+   - [**1.1 Purpose and Scope**](#11-purpose-and-scope)
+   - [**1.2 Project Executive Summary**](#12-project-executive-summary)
+     - [**1.2.1 System Overview**](#121-system-overview)
+     - [**1.2.2 Design Constraints**](#122-design-constraints)
+     - [**1.2.3 Future Contingencies**](#123-future-contingencies)
+   - [**1.3 Document Organization**](#13-document-organization)
+   - [**1.4 Project References**](#14-project-references)
+   - [**1.5 Glossary**](#15-glossary)
+
+[**2. System Architecture**](#2-system-architecture) 
+   - [**2.1 System Hardware Architecture**](#21-system-hardware-architecture) 
+   - [**2.2 System Software Architecture**](#22-system-software-architecture)
+   - [**2.3 Internal Communications Architecture**](#23-internal-communications-architecture) 
+
+[**3. Human-Machine Interface**](#3-human-machine-interface)
+   - [**3.1 Inputs**](#31-inputs)
+   - [**3.2 Outputs**](#32-outputs)
+
+[**4. Detailed Design**](#4-detailed-design)
+   - [**4.1 Hardware Detailed Design**](#41-hardware-detailed-design)
+   - [**4.2 Software Detailed Design**](#42-software-detailed-design)
+   - [**4.3 Internal Communications Detailed Design**](#43-internal-communications-detailed-design)
+
+[**5. External Interfaces**](#5-external-interfaces)
+   - [**5.1 Interface Architecture**](#51-interface-architecture)
+   - [**5.2 Interface Detailed Design**](#52-interface-detailed-design)
+
+[**6. System Integrity Controls**](#6-system-integrity-controls)
 
 ## ***Overview***
   * The System Design Document describes the system requirements, operating environment, system and subsystem architecture, files and database design, input formats, output layouts, human-machine interfaces, detailed design, processing logic, and external interfaces.
@@ -98,10 +103,9 @@ The generated image will conform to the following format:
   * At a high level, the program flow can be viewed sequentially--that is, from one module to the next in a predictable sequence. Each module serves to perform some kind of transformation which gets the input, DOT file(s), closer to the desired output, an image of a graph.
   * ***Manager*** - will serve as an intermediary between the modules. They do not pass information to each other; instead they give it to the Manager which will provide it to the next class in the sequence.
   * ***Configurator*** - This is the first module in the sequence. Here, the command-line arguments from the user are used to determine the location of a single DOT file or directory containing DOT files. A string containing either the file path or directory is passed (through the Manager) to the Reader.
-
-  * ***Reader*** - If a single DOT file’s path is received, that file is read. If a directory is received, every file determined to be a DOT file in that directory is read. File contents are converted to a string . A file to a string is a one-to-one relationship. These strings are collected into a list and passed to the Manager, which will provide them to the Parser class one by one.
-  * ***Parser*** - The Parser module parses the string containing a single file’s contents and creates objects which represent the connections, modules, and nodes. The Parser will only parse one string at a time, which is why the management of multiple strings (multiple DOT files) is assisted by the Manager. The Manager feeds the Parser strings from the list that was provided by the Reader. The Manager also collects the Parser’s results to group them back together.
-  * ***Graph Manipulator*** - The graph manipulator requires all of the graph objects at once. It removes connections within a graph object and adds connections between functions in separate modules (not functions inside the module).
+  * ***Reader*** - If a single DOT file’s path is received, that file is read. If a directory is received, every file determined to be a DOT file in that directory is read. File contents are converted to a string. A file to a string is a one-to-one relationship. These strings are collected into a list passed (through the Manager) to the Parser.
+  * ***Parser*** - The Parser module receives a list of strings, where each string represents the contents of one DOT file. In this case, to parse means to use the string to create objects which represent the connections, modules, and nodes. Only one string (file) will be parsed at a time. The Parser will loop through the list of strings to parse them one by one and collect the resultant graph object into a list of graph objects. The list of graph objects is the output of the Parser, and it will be passed (through the Manager) to the Manipulator to be cleaned up.
+  * ***Graph Manipulator*** - The Manipulator requires all of the graph objects at once, hence the Parser collecting them into a list. It removes connections within a graph object and adds connections between functions in separate modules (not functions inside the module).
   * ***Writer*** - The writer takes the final modified graph objects and writes a file which Dot can create a visual image of. This is the output to the user.
 
 | Module      | In | In Data     | Out     | Out Data     |
@@ -126,6 +130,9 @@ Errors detected by the program will result in exceptions raised in their respect
 [Program Flowchart Here (?)]
 
 ## ***6. System Integrity Controls***
+  * All files handled by this program will make copies of the contents in those files and will never be modifying them directly. The only case in which the contents of a file are modified is upon the creation of the output file. Therefore integrity of data on the system does not need to be addressed.
+  * Test cases have been written to ensure proper function of the Reader system. Beyond that, there is no concern over loss of data integrity with this system.
+
 
 ## ***Appendix A: Dot Language Specification***
 
