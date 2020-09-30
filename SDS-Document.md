@@ -77,20 +77,50 @@
   * The system utilizes the Manager class to be a major communication between all of the various classes. When the program is run, each class depends on the class before it to run because it passes the appropriate information that is needed. Just as shown in the Use Case Diagram in the System Requirements Specification Document, at a high level, the program sequence can be viewed sequentially (predictably from one class to the next), but the Manager will serve as an intermediary between classes so that they do not pass data directly between the two.
 
 ## ***3. Human-Machine Interface***
-
+  * Since there is no need for user input between the input and output stages of the program the user will interact with the program through the command-line. There will be a well-defined list and format of arguments that can be passed to and processed by the program, which are detailed below.
 ### 3.1 Inputs
 ### 3.2 Outputs
+  * The program will output a text file formatted according to the Dot language specification (see Appendix A), which will then be processed by the Dot program and converted into an image file with a graphical representation of the dependencies between graphs that were input.
+The generated image will conform to the following format:
+[INSERT MANUALLY GENERATED GRAPH HERE]
 
 ## ***4. Detailed Design***
 
 ### 4.1 Hardware Detailed Design
+  * C-Dependency Graph is a software project; there is no hardware.
 ### 4.2 Software Detailed Design
+  * At a high level, the program flow can be viewed sequentially--that is, from one module to the next in a predictable sequence. Each module serves to perform some kind of transformation which gets the input, DOT file(s), closer to the desired output, an image of a graph.
+  * ***Manager*** - will serve as an intermediary between the modules. They do not pass information to each other; instead they give it to the Manager which will provide it to the next class in the sequence.
+  * ***Configurator*** - This is the first module in the sequence. Here, the command-line arguments from the user are used to determine the location of a single DOT file or directory containing DOT files. A string containing either the file path or directory is passed (through the Manager) to the Reader.
+
+  * ***Reader*** - If a single DOT file’s path is received, that file is read. If a directory is received, every file determined to be a DOT file in that directory is read. File contents are converted to a string . A file to a string is a one-to-one relationship. These strings are collected into a list and passed to the Manager, which will provide them to the Parser class one by one.
+  * ***Parser*** - The Parser module parses the string containing a single file’s contents and creates objects which represent the connections, modules, and nodes. The Parser will only parse one string at a time, which is why the management of multiple strings (multiple DOT files) is assisted by the Manager. The Manager feeds the Parser strings from the list that was provided by the Reader. The Manager also collects the Parser’s results to group them back together.
+  * ***Graph Manipulator*** - The graph manipulator requires all of the graph objects at once. It removes connections within a graph object and adds connections between functions in separate modules (not functions inside the module).
+  * ***Writer*** - The writer takes the final modified graph objects and writes a file which Dot can create a visual image of. This is the output to the user.
+
+| Module      | In | In Data     | Out     | Out Data     |
+|    :----:   |    :----:   |    :----:   |    :----:   |    :----:   |
+| Configurator      | Command line argument       | Args   | Location of DOT file(s)    | String    |
+| Reader      | Location of DOT file(s)       | String   | Content of file(s)    | List< String>    |
+| Parser      | Single file's Contents       | String   | Graph Object    | Object    |
+| Graph Manipulator      | A collection of graph objects      | Objects   | A collection of modified graph objects    | Objects    |
+| Writer      | The final collection of graph objects       | Objects   | File for Dot to create imae   | File    |
+  * *”Objects” refers to developer created Java objects representing needed details of the graph
+
+
+
+
 ### 4.3 Internal Communications Detailed Design
 
 ## ***5. External Interfaces***
-
+  * The external interface, that is outside of the scope of the system and under development, is the graphical visualization program Dot. Dot is a program that takes in the text files (.dot) that will create the png image of the relationship between modules. 
 ### 5.1 Interface Architecture
+  * Dot is contained within its own binary file. The interactions in our program with the Dot API will be primarily through loading and running the dot binary on the text (.dot) file that the program (Doxygen) has generated to create an image.
 ### 5.2 Interface Detailed Design
+  * Input files must have a file extension of “dot” in order for the program to recognize them as input files. Additionally, input files must adhere to the dot language syntax in order to be processed by the program’s parser.
+Errors detected by the program will result in exceptions raised in their respective modules and handled by the main statement in the Manager module. If, for whatever reason, the error cannot be reconciled by the Manager, the user will be alerted of the error, be provided with any additional error information, and the program will exit.
+[Program Flowchart Here (?)]
+
 
 ## ***6. System Integrity Controls***
 
