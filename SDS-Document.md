@@ -112,10 +112,10 @@ The generated image will conform to the following format:
 |    :----:   |    :----:   |    :----:   |    :----:   |    :----:   |
 | Configurator      | Command line argument       | Args   | Location of DOT file(s)    | String    |
 | Reader      | Location of DOT file(s)       | String   | Content of file(s)    | List< String>    |
-| Parser      | Single file's Contents       | String   | Graph Object    | Object    |
+| Parser      | Content of files(s)       | List< String>   | Graph Objects    | Objects    |
 | Graph Manipulator      | A collection of graph objects      | Objects   | A collection of modified graph objects    | Objects    |
-| Writer      | The final collection of graph objects       | Objects   | File for Dot to create imae   | File    |
-  * *”Objects” refers to developer created Java objects representing needed details of the graph
+| Writer      | The final collection of graph objects       | Objects   | File for Dot to create image   | File    |
+  * Note: "Objects" refers to developer created Java objects representing needed details of the graph (node, connection, etc).
 
 ### 4.3 Internal Communications Detailed Design
   * Communications between the modules within the system will be done through Java primitive types, built-in classes (such as Strings), and well-defined enumerators that will be defined within the specified module package (e.g. Configurator package, which contains the ConfigReturnType enumerator). Otherwise, communication from within modules will be to the user in standard out through Java’s built-in logging functions.
