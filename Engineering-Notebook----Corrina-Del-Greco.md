@@ -1,11 +1,18 @@
 # Engineering Notebook -- Corrina Del Greco
 
+### 10/1/2020
+* Resolved issue with submitting SRS/SDS documentation (we had a markdown wiki, Canvas assignment asked for .dox).
+* Sprint 1 Demo
+
 ### 9/30/2020
 * Met with team to work on SDS
-* Discussed Parser--whether looping through each "file" (string) and collecting results was the Manager's job (send one string at a time to the Parser) or the Parser's (receive list, return list). Decided on Parser.
+* Discussed Parser--whether looping through each "file" (string) and collecting results was the Manager's job (send one string at a time to the Parser) or the Parser's (receive list, return list). Decided on Parser for simplicity's sake.
 
 ### 9/29/2020
 * Met with team to work on SDS
+
+### 9/24/2020
+* Met with team, worked through Luis' merge conflict issue
 
 ### 9/22/2020
 * Helped Sam pull the changes that I made to the master branch into her PR branch
