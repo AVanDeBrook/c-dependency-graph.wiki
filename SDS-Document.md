@@ -115,7 +115,7 @@ The generated image will conform to the following format:
 | Parser      | Content of files(s)       | List< String>   | Graph Objects    | Objects    |
 | Graph Manipulator      | A collection of graph objects      | Objects   | A collection of modified graph objects    | Objects    |
 | Writer      | The final collection of graph objects       | Objects   | File for Dot to create image   | File    |
-  * Note: "Objects" refers to developer created Java objects representing needed details of the graph (node, connection, etc).
+  * Note: "Objects" refers to developer created Java objects representing needed attributes of the graph (node, connection, etc).
 
 ### 4.3 Internal Communications Detailed Design
   * Communications between the modules within the system will be done through Java primitive types, built-in classes (such as Strings), and well-defined enumerators that will be defined within the specified module package (e.g. Configurator package, which contains the ConfigReturnType enumerator). Otherwise, communication from within modules will be to the user in standard out through Java’s built-in logging functions.
