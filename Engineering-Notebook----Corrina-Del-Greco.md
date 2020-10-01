@@ -1,5 +1,12 @@
 # Engineering Notebook -- Corrina Del Greco
 
+### 9/30/2020
+* Met with team to work on SDS
+* Discussed Parser--whether looping through each "file" (string) and collecting results was the Manager's job (send one string at a time to the Parser) or the Parser's (receive list, return list). Decided on Parser.
+
+### 9/29/2020
+* Met with team to work on SDS
+
 ### 9/22/2020
 * Helped Sam pull the changes that I made to the master branch into her PR branch
    * Encountered merge conflicts
