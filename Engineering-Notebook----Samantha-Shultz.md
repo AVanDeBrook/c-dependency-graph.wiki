@@ -1,6 +1,6 @@
 # Engineering Notebook -- Samantha Shultz
 ## Things I am Doing
-* Understanding Dot
+* Understanding Dot Language (using https://www.graphviz.org/doc/info/lang.html)
 * Understanding how Parser will work
 ## Things Done
 * Work on reader class; read a single file and read a directory
