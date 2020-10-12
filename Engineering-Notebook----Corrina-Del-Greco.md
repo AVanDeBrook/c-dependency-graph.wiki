@@ -34,7 +34,7 @@
 * Discussed design of the Parser with the team
    * Listened to Aaron explain his idea of using a Lexer to tokenize the strings
       * High level: each line in the DOT file is parsed to determine what type of information it gives, so we can store that enumerated type and the information. Allows easier processing of the info later, when creating graph objects
-         * Ex: Node8 -> Node9 [<values>]; turns into a token of type EDGE_STMT and value "Node8->Node9[<values>]"
+         * Ex: Node8 -> Node9 [values]; turns into a token of type EDGE_STMT and value "Node8->Node9[values]"
    * Saw Aaron's work-in-progress code
    * Design helped break up the Parser and make the next steps clearer
    * Agreed to let Aaron finish his code, me help clean it up/refactor, and then divvy up remaining work
