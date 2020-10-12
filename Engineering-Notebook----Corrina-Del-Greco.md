@@ -1,12 +1,56 @@
 # Engineering Notebook -- Corrina Del Greco
 
+### 10/10/2020
+* Refactored Lexer code
+   * Added attributes to TokenType enum (id, keyword, maps)
+      * Discussed with team if this was a overcomplicated implementation, whether there were benefits
+   * Used enum to determine if type is a keyword or not
+   * Fancified regex to simplify code
+      * Previously regex was used to look for "Node#" which is a prefix for multiple token types, then we scanned ahead to look for more identifiers. A more complex regex meant we could look for the whole phrase, and no more substring business to get the value following
+      * Learned about regex:
+         * ^ means it's the beginning of the string - solved problem where "Node# [" was getting confused on the second part of "Node# -> Node# ["
+         * /d for digit can be used in place of [0-9]
+         * \+ means one or more of the thing before it, like from the class Organization of Programming Languages
+* Pushed work on Lexer to GitHub
+   * Learned how to use git stash properly
+      * Originally, my code changes were made on Aaron's branch, but in order to allow other team members to review it before affecting Aaron's work, I moved it to my own branch to push the code
+      * Still on Aaron's branch (vandebrook-12), I stored my uncommitted changes:
+      ```bash
+      $ git stash
+      ```
+      * Then I made my new branch. Since Aaron's work was in PR and could merge to master, instead of branching off of Aaron's branch I branched off of master and pulled Aaron's work in:
+      ```bash
+      $ git checkout master
+      $ git checkout -b delgreco-12
+      $ git pull origin vandebrook-12
+      ```
+      * I then un-stored my changes to my new branch:
+      ```bash
+      $ git stash apply
+      ```
+      * After making sure the code ran as expected, I could stage, commit, and push to my own branch for others to review.
+ 
+### 10/8/2020
+* Discussed design of the Parser with the team
+   * Listened to Aaron explain his idea of using a Lexer to tokenize the strings
+      * High level: each line in the DOT file is parsed to determine what type of information it gives, so we can store that enumerated type and the information. Allows easier processing of the info later, when creating graph objects
+         * Ex: Node8 -> Node9 [<values>]; turns into a token of type EDGE_STMT and value "Node8->Node9[<values>]"
+   * Saw Aaron's work-in-progress code
+   * Design helped break up the Parser and make the next steps clearer
+   * Agreed to let Aaron finish his code, me help clean it up/refactor, and then divvy up remaining work
+
+### 10/6/2020
+* Met with the team to assign stories for Sprint 2
+   * Parser was going to be a massive job, needed split up in order to assign but wasn't sure how to without a design
+   * Luis and Aaron had a design idea, needed some time to shape it up
+
 ### 10/1/2020
-* Resolved issue with submitting SRS/SDS documentation (we had a markdown wiki, Canvas assignment asked for .dox).
-* Sprint 1 Demo
+* Resolved issue with submitting SRS/SDS documentation (we had a markdown wiki, Canvas assignment asked for .dox)
+* Presented for Sprint 1 Demo
 
 ### 9/30/2020
 * Met with team to work on SDS
-* Discussed Parser--whether looping through each "file" (string) and collecting results was the Manager's job (send one string at a time to the Parser) or the Parser's (receive list, return list). Decided on Parser for simplicity's sake.
+* Discussed Parser--whether looping through each "file" (string) and collecting results was the Manager's job (send one string at a time to the Parser) or the Parser's (receive list, return list). Decided on Parser for simplicity's sake
 
 ### 9/29/2020
 * Met with team to work on SDS
@@ -38,7 +82,7 @@
    * Created method stubs for future stories to know what the expected input and output is
    * Refactored my code
       * Originally had the helper classes (Reader, Parser, Manipulator, etc) creating instances of the Manager class so they could call a provideXXX() method to give the Manager their result (the thinking behind this was the design: the Manager serves as an intermediary and the classes do not share data)
-      * Decided that ^ was ridiculous and instead properly used return types (had Manager call a method in the class to return the result).
+      * Decided that ^ was ridiculous and instead properly used return types (had Manager call a method in the class to return the result)
 
 ### 9/??/2020
 * Met with team to discuss program design and workflow
