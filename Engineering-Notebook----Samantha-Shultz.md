@@ -15,3 +15,6 @@
 ## Things I have Learned
 * Push/pull on git, working with GitBash
 * Working with merging code, using TortoiseGit
+* Understand how the dot files are written
+* Understand dot language
+* Understand and how to work with a Parser
