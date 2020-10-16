@@ -1,5 +1,11 @@
 # Engineering Notebook -- Corrina Del Greco
 
+#### TODO future:
+* Write story cards
+* Write javadocs in code
+* Update wiki and documentation to reflect new program design changes
+* Update documentation according to feedback received by Tayler and Liu
+
 ### 10/15/2020
 * Merged the Lexer PR
 * Worked with Sam to...
