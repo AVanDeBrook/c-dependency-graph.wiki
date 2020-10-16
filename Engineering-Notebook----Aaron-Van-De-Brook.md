@@ -9,3 +9,27 @@
 * How to set up and use the [Gradle](https://gradle.org/) build system in a project (and in an IDE other than Eclipse)
 * How to integrate JUnit into a Gradle project on both Windows and Linux
 * [AdoptOpenJDK](https://adoptopenjdk.net/) provides Java binaries that are relatively easy to use and install that are also an easy way to migrate from Oracle's JDK to an open source version
+
+## Specific Events
+
+### 10/16
+* Idea to fix the previously described problem: store a collection of Node objects, when an edge object is created, link it to the two Node objects
+  * Potential problem with idea: sometimes a node is created, then and edge with a reference to a node that is created afterward, this can lead to null pointer exceptions
+    * Check if the both nodes have been defined when creating a new Edge, if one isn't then skip the link for that Edge and fill it out at the end of the function before it returns.
+
+### 10/15
+* Parser class mostly finished, trying to figure out the best way to store node and edge information
+  * Changed return type of parse function to void and storing Node and Edge objects as class attributes, which can then be retrieved by calling context
+* Created an Edge class represent connections between nodes
+  * Potential problem with how Edges handle connections: they only store the `node_id`, not a reference to a specific object, if 2 `node_id`s exist for the same function there will be problems when trying to process the graph into the end result
+
+### 10/04 - 10/12
+* Created Lexer Class
+  * Ran into troubles with Enumerators and Strings
+    * Corrina fixed the Enum problems, used char arrays and Arrays utilities to fix string problems
+  * Class reads files one line at a time, and matches specific statements char by char
+
+### 9/27 - 10/8
+* Finished polishing code from sprint 1. Started designing Parser, Lexer system
+* Can't figure out what tokenize and how or how to pass information from the Lexer to the Parser
+  * Created a Token class to store the token type and value of the token, returns from Lexer once it is done tokenizing a line
