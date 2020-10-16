@@ -1,5 +1,26 @@
 # Engineering Notebook -- Corrina Del Greco
 
+### 10/15/2020
+* Merged the Lexer PR
+* Worked with Sam to...
+   * Change Luis' Parser code so that it uses hash maps instead of 2D arrays for key value pairs
+      * Because retrieving a value from a map is faster and requires less manual looping and searching
+      * Because adding values to a map doesn't require index work
+   * Set up Sam's automatic code formatter in Eclipse
+* Worked with Aaron to...
+   * Change the attributes of the Node class
+      * Because we wanted to more closely match the [grammar definition](https://www.graphviz.org/doc/info/lang.html) so it's understandable
+      * Because we wanted to stop storing information that is irrelevant to us like the font/size/shape/color attribute string
+   * Delete the Graph class
+      * Because separating nodes into graph containers to just combine them later seemed disadvantageous
+      * Because it had no attributes we needed
+   * Add an Edge class
+      * Because we had been combining it with the node class, but really there are no shared attributes whatsoever
+      * Because we needed somewhere to store the source and destination of the edge statements
+   * Change the Parser to use substrings instead of StringTokenizer
+      * Because substrings suited our needs better
+      * Note: I'm referring to the StringTokenizer from java, not our tokenizer (Lexer), that remains untouched.
+
 ### 10/10/2020
 * Refactored Lexer code
    * Added attributes to TokenType enum (id, keyword, maps)
@@ -33,11 +54,11 @@
 ### 10/8/2020
 * Discussed design of the Parser with the team
    * Listened to Aaron explain his idea of using a Lexer to tokenize the strings
-      * High level: each line in the DOT file is parsed to determine what type of information it gives, so we can store that enumerated type and the information. Allows easier processing of the info later, when creating graph objects
+      * Lexer at a high level: each line in the DOT file is parsed to determine what type of information it gives, so we can store that enumerated type and the information. Allows easier processing of the info later, when creating graph objects
          * Ex: Node8 -> Node9 [values]; turns into a token of type EDGE_STMT and value "Node8->Node9[values]"
    * Saw Aaron's work-in-progress code
    * Design helped break up the Parser and make the next steps clearer
-   * Agreed to let Aaron finish his code, me help clean it up/refactor, and then divvy up remaining work
+   * Agreed to have Aaron finish his code, me help clean it up/refactor, and then divvy up remaining work
 
 ### 10/6/2020
 * Met with the team to assign stories for Sprint 2
