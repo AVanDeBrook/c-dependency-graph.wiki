@@ -14,8 +14,9 @@
 
 ### 10/16
 * Idea to fix the previously described problem: store a collection of Node objects, when an edge object is created, link it to the two Node objects
-  * Potential problem with idea: sometimes a node is created, then and edge with a reference to a node that is created afterward, this can lead to null pointer exceptions
-    * Check if the both nodes have been defined when creating a new Edge, if one isn't then skip the link for that Edge and fill it out at the end of the function before it returns.
+  * Potential problem with idea: sometimes a node is created, then and edge with a reference to a node that is created afterward, this can lead to null pointer exceptions.
+  * Check if the both nodes have been defined when creating a new Edge, if one isn't then skip the link for that Edge and fill it out at the end of the function before it returns.
+* Added as much documentation as possible in the current state in the project. Identified possible bugs _if_ attribute lists aren't present when we try to process things like the function label.
 
 ### 10/15
 * Parser class mostly finished, trying to figure out the best way to store node and edge information
