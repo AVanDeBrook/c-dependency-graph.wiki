@@ -1,5 +1,17 @@
 # Engineering Notebook -- Luis Mora
-* Things I have learned this semester
+
+## 10/12/20 - 10/17/20
+
+* worked on initial implementation of parser
+ * handled major cases except edge case
+ * helped in refactoring the parser -- suggested using maps instead of loops to speed up process
+ * brainstorming next step in the logic flow
+ * finding and solving errors in logic flow --- are nodes added unique? how are we saving connections? 
+
+
+
+
+## Things I have learned this semester
   * Markdown
   * Git Links/ Wiki's
   * how to work with Gradle
