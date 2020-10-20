@@ -10,6 +10,11 @@
 * After pulling all code, I kept getting error "String cannot be resolved to a type"
 * Correct Java version was not installed, all fixed now
 ## Calendar Events
+### 11/24/20
+### 11/17/20
+### 11/10/20
+### 11/03/20
+### 10/27/20
 ### 10/20/20
 * Wrote code that uses hash maps instead of 2D arrays for key value pairs (Retrieves a value from a map much faster than original code that went through each line and it does not require index work)
 * Automatic code formatter got set-up on my Eclipse
