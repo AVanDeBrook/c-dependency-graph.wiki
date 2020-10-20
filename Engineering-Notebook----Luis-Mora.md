@@ -5,8 +5,9 @@
 * worked on initial implementation of parser
  * handled major cases except edge case
  * helped in refactoring the parser -- suggested using maps instead of loops to speed up process
- * brainstorming/designing next step in the logic flow
+ * brainstorming/designing next step in the logic flow -- removing internal connections within manipulator
  * finding and solving errors in logic flow --- are nodes added unique? how are we saving connections? 
+ * design - should the parser make modules or the manipulator?
  * thinking of test cases for parser
 
 
