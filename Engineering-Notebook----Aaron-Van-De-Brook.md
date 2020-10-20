@@ -5,6 +5,10 @@
 * Manipulator Design:
   * Separate nodes into module in parser
   * Decided to delete the manipulator class and re-distribute its job(s) into parser
+* New parser responsibilities:
+  * Check for duplicate edges/nodes, before adding nodes (edges?)
+  * Separate into modules (based on module prefix)
+  * Trim "internal" connections
 
 ### 10/20 - Standup Meeting
 * What I did: Refactored Parser, added story cards to reflect what we need to do for sprint 3, identified problem with how Nodes are connected, added detailed documentation to every class that we have finished or are actively working on
