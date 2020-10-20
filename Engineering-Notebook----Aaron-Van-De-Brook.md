@@ -12,6 +12,11 @@
 
 ## Specific Events
 
+### 10/20
+* Manipulator Design:
+  * Separate nodes into module in parser
+  * Decided to delete the manipulator class and re-distribute its job(s) into parser
+
 ### 10/20 - Standup Meeting
 * What I did: Refactored Parser, added story cards to reflect what we need to do for sprint 3, identified problem with how Nodes are connected, added detailed documentation to every class that we have finished or are actively working on
 * What I am doing: Fixing the issue mentioned above
