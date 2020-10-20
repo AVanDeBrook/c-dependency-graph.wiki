@@ -12,6 +12,11 @@
 
 ## Specific Events
 
+### 10/20 - Standup Meeting
+* What I did: Refactored Parser, added story cards to reflect what we need to do for sprint 3, identified problem with how Nodes are connected, added detailed documentation to every class that we have finished or are actively working on
+* What I am doing: Fixing the issue mentioned above
+* What I am doing next: Working on manipulator module
+
 ### 10/16
 * Idea to fix the previously described problem: store a collection of Node objects, when an edge object is created, link it to the two Node objects
   * Potential problem with idea: sometimes a node is created, then and edge with a reference to a node that is created afterward, this can lead to null pointer exceptions.
