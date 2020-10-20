@@ -1,20 +1,25 @@
 # Engineering Notebook -- Samantha Shultz
-## Things I am Doing
-* Learn lexer/parser and reading lines of dot files
-* Working on using HashMaps to be able to search for keys and values rather than running through each line of code
-## Things Done
-* Work on reader class; read a single file and read a directory
-* Finished working on reader class with Corrina
-* Finishing SRS before due date
-* Finishing SDS before due date
-* Understand Dot Language (using https://www.graphviz.org/doc/info/lang.html)
-* Understand how Parser will work
-## Roadblocks Encountered 
-* After pulling all code, I kept getting error "String cannot be resolved to a type"
-* Correct Java version was not installed, all fixed now
 ## Things I have Learned
 * Push/pull on git, working with GitBash
 * Working with merging code, using TortoiseGit
 * Understand how the dot files are written
 * Understand dot language
 * Understand and how to work with a Parser
+* Using information learned in a previous course and actually implementing it in code (Hashmaps)
+## Roadblocks Encountered 
+* After pulling all code, I kept getting error "String cannot be resolved to a type"
+* Correct Java version was not installed, all fixed now
+## Calendar Events
+### 10/20/20
+* Wrote code that uses hash maps instead of 2D arrays for key value pairs (Retrieves a value from a map much faster than original code that went through each line and it does not require index work)
+* Automatic code formatter got set-up on my Eclipse
+### 10/15/20
+* Learn lexer/parser and reading lines of dot files
+* Working on using HashMaps to be able to search for keys and values rather than running through each line of code
+### 9/27/20 -> 10/13/20
+* Work on reader class; read a single file and read a directory
+* Finished working on reader class with Corrina
+* Finishing SRS before due date
+* Finishing SDS before due date
+* Understand Dot Language (using https://www.graphviz.org/doc/info/lang.html)
+* Understand how Parser will work
