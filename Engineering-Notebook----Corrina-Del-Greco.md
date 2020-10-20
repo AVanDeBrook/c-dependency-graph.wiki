@@ -1,5 +1,9 @@
 # Engineering Notebook -- Corrina Del Greco
 
+### Standup 10/20/2020
+* See 10/15/2020
+* See TODO future
+
 #### TODO future:
 * Write story cards
 * Write javadocs in code
