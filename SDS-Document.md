@@ -112,7 +112,7 @@
 | Writer      | The final collection of graph objects       | Objects   | File for Dot to create image   | File    |
   * Note: "Objects" refers to developer created Java objects representing needed attributes of the graph (node, connection, etc).
 
-### 4.2#  Internal Communications Detailed Design
+### 4.2 Internal Communications Detailed Design
   * Communications between the modules within the system will be done through Java primitive types, built-in classes (such as Strings), and well-defined enumerators that will be defined within the specified module package (e.g. Configurator package, which contains the ConfigReturnType enumerator). Otherwise, communication from within modules will be to the user in standard out through Java’s built-in logging functions.
 
 ## ***5. External Interfaces***
@@ -131,6 +131,6 @@ Errors detected by the program will result in exceptions raised in their respect
 ## ***Appendix A: Dot Language Specification***
   * The formal specification of the Dot Language can be found here: https://www.graphviz.org/doc/info/lang.html
 
-## ***Appendix B: Manually Generate 
+## ***Appendix B: Manually Generate***
 
 
