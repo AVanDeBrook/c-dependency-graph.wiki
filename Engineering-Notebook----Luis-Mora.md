@@ -2,6 +2,8 @@
 
 ## 10/22/2020
  * have been working on changing the design of graph - node to node - edge
+ * merged second draft of parser --- parser absorbed job of graph manipulator
+ * graph objects were removed and will be handled with Node and Edge type array lists
  * am and will work on finishing parser with team
 
 ## 10/12/20 - 10/17/20
