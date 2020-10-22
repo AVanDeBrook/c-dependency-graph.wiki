@@ -9,6 +9,7 @@
 | Version/Author      | Date |
 |    :----:   |    :----:   |
 | 1.0      | 10.1.20      |
+| 2.0      | 10.22.20      |
 
 ## ***Table of Contents***
 [**1. Introduction**](#1-introduction)
