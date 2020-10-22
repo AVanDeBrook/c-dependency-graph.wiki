@@ -1,4 +1,4 @@
-NOTE: This page is in need of updating to reflect new design changes!
+NOTE: Page is in need of updating to reflect new design changes
 
 # Program Flow Design
 
