@@ -10,7 +10,7 @@
 * After pulling all code, I kept getting error "String cannot be resolved to a type"
 * Correct Java version was not installed, all fixed now
 ## Calendar Events
-### 11/22/20
+### 10/22/20
 * Worked with Corrina to make a V2 of SDD
 * Worked to also update story cards 
 * Plan to work tomorrow on grouping modules and sorting
