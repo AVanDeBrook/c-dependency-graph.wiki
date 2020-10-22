@@ -22,6 +22,6 @@
   * [Gradle Installation w/ Eclipse](https://github.com/AVanDeBrook/c-dependency-graph/wiki/How-to-Configure-Gradle-on-Eclipse)
     * [Gradle CLI Commands](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Useful-Commands-for-Gradle)
   * [Waf Guide](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Waf-Guide)
-  * [Eclipse Dev Environment](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Setting-Up-Dev-Environment)
+  * [Eclipse Dev Environment](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Setting-Up-Eclipse-Dev-Environment)
 * Workflow
   * [Git Workflow](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Project-Workflow)
