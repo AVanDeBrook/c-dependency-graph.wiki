@@ -15,7 +15,6 @@
 * Notes
   * [DOT Language](https://github.com/AVanDeBrook/c-dependency-graph/wiki/The-DOT-Language-Notes)
   * [Long Term Notes](https://github.com/AVanDeBrook/c-dependecy-graph/wiki/Long-Term-Notes)
-  * [Useful Links](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Useful-Links)
 * [Tools](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Description-for-the-Installation-and-Running-of-the-Build-System)
   * [Doxygen Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Doxygen-Installation)
   * [Foxconda3 Installation](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Foxconda-3-Installation-Guide)
