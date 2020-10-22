@@ -1,3 +1,5 @@
+NOTE: Page is in need of updating to reflect new design changes
+
 # Parser Design
 * If we want a fully functional parser we'll need a parser/lexer system, otherwise we can use string functions built-in to Java's String class
 
