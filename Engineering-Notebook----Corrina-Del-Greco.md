@@ -1,13 +1,14 @@
 # Engineering Notebook -- Corrina Del Greco
 
-### Standup 10/20/2020
-* See 10/15/2020
-* See TODO future
+### 10/22/2020
+* Worked with Sam to update SDD Wiki based on feedback from Liu and Tayler
+* Wrote and assigned stories for remaining work on Parser, documentation work
+* Organized board
+* Reviewed and approved Parser PR
+* Organized Wiki pages
 
-#### TODO future:
-* Write story cards
-* Update wiki and documentation to reflect new program design changes
-* Update documentation according to feedback received by Tayler and Liu
+### 10/20/2020
+* Met with team to discuss Parser design, decided Manipulator's jobs were more easily done as a part of the Parser
 
 ### 10/15/2020
 * Merged the Lexer PR
