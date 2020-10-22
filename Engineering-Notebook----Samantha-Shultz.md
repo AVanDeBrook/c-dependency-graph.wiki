@@ -11,9 +11,9 @@
 * Correct Java version was not installed, all fixed now
 ## Calendar Events
 ### 11/22/20
-* Worked with Corrina to:
-** make a V2 of SDD
-* 
+* Worked with Corrina to make a V2 of SDD
+* Worked to also update story cards 
+* Plan to work tomorrow on grouping modules and sorting
 ### 10/20/20
 * Wrote code that uses hash maps instead of 2D arrays for key value pairs (Retrieves a value from a map much faster than original code that went through each line and it does not require index work)
 * Automatic code formatter got set-up on my Eclipse
