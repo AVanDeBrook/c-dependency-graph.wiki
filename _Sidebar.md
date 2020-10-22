@@ -11,7 +11,6 @@
   * [Luis Mora](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Engineering-Notebook----Luis-Mora)
   * [Samantha Shultz](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Engineering-Notebook----Samantha-Shultz)
 * Meetings
-  * [Notes](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Meeting-Notes)
   * [Recordings](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Meeting-Recordings)
 * Notes
   * [DOT Language](https://github.com/AVanDeBrook/c-dependency-graph/wiki/The-DOT-Language-Notes)
