@@ -1,5 +1,9 @@
 # Engineering Notebook -- Luis Mora
 
+## 10/22/2020
+ * have been working on changing the design of graph - node to node - edge
+ * am and will work on finishing parser with team
+
 ## 10/12/20 - 10/17/20
 
 * worked on initial implementation of parser
