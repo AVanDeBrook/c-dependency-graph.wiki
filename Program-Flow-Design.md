@@ -1,3 +1,5 @@
+NOTE: This page is in need of updating to reflect new design changes!
+
 # Program Flow Design
 
 The project has a Manager class, which serves as an intermediary between the other classes. They do not pass information to each other; instead they give it to the Manager which will provide it to the next class in the sequence.
