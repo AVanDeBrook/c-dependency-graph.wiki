@@ -22,18 +22,16 @@
    - [**1.5 Glossary**](#15-glossary)
 
 [**2. System Architecture**](#2-system-architecture) 
-   - [**2.1 System Hardware Architecture**](#21-system-hardware-architecture) 
-   - [**2.2 System Software Architecture**](#22-system-software-architecture)
-   - [**2.3 Internal Communications Architecture**](#23-internal-communications-architecture) 
+   - [**2.1 System Software Architecture**](#21-system-software-architecture) 
+   - [**2.2 Internal Communications Architecture**](#22-internal-communications-architecture) 
 
 [**3. Human-Machine Interface**](#3-human-machine-interface)
    - [**3.1 Inputs**](#31-inputs)
    - [**3.2 Outputs**](#32-outputs)
 
 [**4. Detailed Design**](#4-detailed-design)
-   - [**4.1 Hardware Detailed Design**](#41-hardware-detailed-design)
-   - [**4.2 Software Detailed Design**](#42-software-detailed-design)
-   - [**4.3 Internal Communications Detailed Design**](#43-internal-communications-detailed-design)
+   - [**4.1 Software Detailed Design**](#41-software-detailed-design)
+   - [**4.2 Internal Communications Detailed Design**](#42-internal-communications-detailed-design)
 
 [**5. External Interfaces**](#5-external-interfaces)
    - [**5.1 Interface Architecture**](#51-interface-architecture)
@@ -50,7 +48,7 @@
   * The purpose of the system is to create visual representations of the dependencies between modules to reduce the amount of work necessary to refractor modules.
 
 ### 1.2 Project Executive Summary
-  * The project creates a visual representation of a software project through a dependency graph between modules.
+  * Test-driven development (TDD) has been used widely to improve the quality for software development. To use TDD for embedded systems based on the C programming language, we must be able to run the tests on the host computer, which involves the mockup of the functions designed to run on the target. To reduce the amount of work of mocking-up, we need to reduce the number of function calls (the dependencies) between modules (a module is usually contained in a single source file) as much as possible. Seeing the graph of dependencies is the first step to reduce it. Doxygen can be used to generate call graphs and caller graphs of all functions in a project by generating the DOT (a graph description language) source files, which can be processed by Graphviz (the tool that processes DOT files). While these graphs can show us the dependencies between different modules, they are too cluttered. We need to reduce these graphs to only display the dependencies between the modules.
 
 #### 1.2.1 System Overview
   * The system takes in generated .dot files (from Doxygen) and then reads/parses them to find the different relationships between each of the modules. The system uses these relationships to output a new .dot file with the reformatted graph. The system then takes these generated text files and uses Dot to create an actual dependency graph image (png). The system is required to only take in applicable files. 
@@ -60,26 +58,27 @@
   * Future contingencies include the addition of a graphical user interface (GUI). The GUI will be used to facilitate a user’s interaction with the system. If the GUI cannot be built, the system shall use command line arguments to generate output. 
    
 ### 1.3 Document Organization
-  * This System Design Document is organized into six sections, including this introduction section. Following this, the document will go over the system architecture, the human-machine interface, the software/hardware and internal communications design, external interfaces, and the system integrity controls.
+  * This System Design Document is organized into six sections, including this introduction section. Following this, the document will go over the system architecture, the human-machine interface, the software and internal communications design, external interfaces, and the system integrity controls.
+
 ### 1.4 Project References
-  * Product Backlog - 9.8.20
-  * Product Vision Statement - 9.15.20
-  * System Requirements Specification - 9.25.20
+  * Product Vision Statement
+  * System Requirements Specification
+  * Language Grammar (https://www.graphviz.org/doc/info/lang.html)
+
 ### 1.5 Glossary
-  * Doxygen - a documentation generator, a tool for writing software reference documentation
-  * Dot - a graph generator, a tool for processing text files with the .dot extension and converting them to PNG images
-  * PNG - portable network graphic
   * .dot - . template files created by Microsoft Word to have pre-formatted settings for generation of further DOC or DOCX files
+  * Dot - a graph generator, a tool for processing text files with the .dot extension and converting them to PNG images
+  * Doxygen - a documentation generator, a tool for writing software reference documentation
+  * PNG - portable network graphic
 
 ## ***2. System Architecture*** 
   * The system is able to take in applicable .dot files to understand the relationship between modules. Once that is produced, it can then develop a dependency graph for the user to better understand the relationships within their system.
 
-### 2.1 System Hardware Architecture
-  * This system requires no hardware. 
-### 2.2 System Software Architecture
+### 2.1 System Software Architecture
   * This system is programmed in Java and has various classes. The Manager class acts as an intermediary system that passes along necessary data for lower classes to handle. The Configurator class takes in the file or directory location and ensures that these paths exist. The Configurator then passes these along to the Reader class that then checks to see if these files are valid .dot files and converts their contents into strings which are added to a list. The Parser class then processes this list to figure out the relationships between modules with the help of the Graph Manipulator class. This information is then  given to the Writer class to output reformatted .dot files that will be used to create the images of the dependency graph.
-### 2.3 Internal Communications Architecture
+### 2.2 Internal Communications Architecture
   * The system utilizes the Manager class to be a major communication between all of the various classes. When the program is run, each class depends on the class before it to run because it passes the appropriate information that is needed. Just as shown in the Use Case Diagram in the System Requirements Specification Document, at a high level, the program sequence can be viewed sequentially (predictably from one class to the next), but the Manager will serve as an intermediary between classes so that they do not pass data directly between the two.
+  * {INSERT MODULE DIAGRAM HERE}
 
 ## ***3. Human-Machine Interface***
   * Since there is no need for user input between the input and output stages of the program the user will interact with the program through the command-line. There will be a well-defined list and format of arguments that can be passed to and processed by the program, which are detailed below.
@@ -91,15 +90,11 @@
   * A help function can be invoked by the system when the user inputs a -h command. The user can also provide a single input file or a single directory location following the command -s and -d respectively. The program processes these arguments, and if they exist and are valid, stores the location for the next class.
 
 ### 3.2 Outputs
-  * The program will output a text file formatted according to the Dot language specification (see Appendix A), which will then be processed by the Dot program and converted into an image file with a graphical representation of the dependencies between graphs that were input.
-The generated image will conform to the following format:
-[INSERT MANUALLY GENERATED GRAPH HERE]
+  * The program will output a text file formatted according to the Dot language specification (see Appendix A), which will then be processed by the Dot program and converted into an image file with a graphical representation of the dependencies between graphs that were input. The generated image will conform to the following format (Appendix B).
 
 ## ***4. Detailed Design***
 
-### 4.1 Hardware Detailed Design
-  * C-Dependency Graph is a software project; there is no hardware.
-### 4.2 Software Detailed Design
+### 4.1 Software Detailed Design
   * At a high level, the program flow can be viewed sequentially--that is, from one module to the next in a predictable sequence. Each module serves to perform some kind of transformation which gets the input, DOT file(s), closer to the desired output, an image of a graph.
   * ***Manager*** - will serve as an intermediary between the modules. They do not pass information to each other; instead they give it to the Manager which will provide it to the next class in the sequence.
   * ***Configurator*** - This is the first module in the sequence. Here, the command-line arguments from the user are used to determine the location of a single DOT file or directory containing DOT files. A string containing either the file path or directory is passed (through the Manager) to the Reader.
@@ -117,7 +112,7 @@ The generated image will conform to the following format:
 | Writer      | The final collection of graph objects       | Objects   | File for Dot to create image   | File    |
   * Note: "Objects" refers to developer created Java objects representing needed attributes of the graph (node, connection, etc).
 
-### 4.3 Internal Communications Detailed Design
+### 4.2#  Internal Communications Detailed Design
   * Communications between the modules within the system will be done through Java primitive types, built-in classes (such as Strings), and well-defined enumerators that will be defined within the specified module package (e.g. Configurator package, which contains the ConfigReturnType enumerator). Otherwise, communication from within modules will be to the user in standard out through Java’s built-in logging functions.
 
 ## ***5. External Interfaces***
@@ -127,7 +122,6 @@ The generated image will conform to the following format:
 ### 5.2 Interface Detailed Design
   * Input files must have a file extension of “dot” in order for the program to recognize them as input files. Additionally, input files must adhere to the dot language syntax in order to be processed by the program’s parser.
 Errors detected by the program will result in exceptions raised in their respective modules and handled by the main statement in the Manager module. If, for whatever reason, the error cannot be reconciled by the Manager, the user will be alerted of the error, be provided with any additional error information, and the program will exit.
-[Program Flowchart Here (?)]
 
 ## ***6. System Integrity Controls***
   * All files handled by this program will make copies of the contents in those files and will never be modifying them directly. The only case in which the contents of a file are modified is upon the creation of the output file. Therefore integrity of data on the system does not need to be addressed.
@@ -135,6 +129,8 @@ Errors detected by the program will result in exceptions raised in their respect
 
 
 ## ***Appendix A: Dot Language Specification***
+  * The formal specification of the Dot Language can be found here: https://www.graphviz.org/doc/info/lang.html
 
+## ***Appendix B: Manually Generate 
 
 
