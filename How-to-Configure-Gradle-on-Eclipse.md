@@ -1,3 +1,11 @@
+# Gradle
+Gradle is a build system designed to work with Java.
+## Useful Gradle commands
+* clean - deletes the build directory
+* build - assembles and tests this project
+* run - runs this project as a JVM application
+Example: `gradle clean build run` to do everything in one command
+
 # How to Configure Gradle on Eclipse
 ## Gradle Installation
 * Download the Gradle binary [here](https://gradle.org/next-steps/?version=6.6.1&format=bin)
