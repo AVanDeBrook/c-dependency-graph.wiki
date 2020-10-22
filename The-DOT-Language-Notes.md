@@ -1,3 +1,6 @@
+* [The DOT Language grammar page](https://www.graphviz.org/doc/info/lang.html)
+* [Extra Information on drawing graphs with DOT](https://www.graphviz.org/pdf/dotguide.pdf)
+
 To develop a parser later on, a good knowledge of the DOT language is needed. The following grammar is used in ```.dot``` files to describe connections.
 
 Terminals are shown in bold font and nonterminals in italics. Literal characters are given in single quotes. Parentheses ( and ) indicate grouping when needed. Square brackets [ and ] enclose optional items. Vertical bars | separate alternatives. 
