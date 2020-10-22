@@ -1,6 +1,6 @@
-# Abstract Program Flowchart
+NOTE: This page is in need of updating to reflect new design changes!
 
-Currently in need of updating!
+# Abstract Program Flowchart
 
 ![](https://github.com/AVanDeBrook/c-dependency-graph/blob/master/wiki/images/abstract-flowchart.png)
 
