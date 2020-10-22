@@ -1,4 +1,4 @@
-# Setting Up Development Environment
+# Setting Up Eclipse Development Environment
 
 Prerequisites: You have downloaded the Eclipse IDE and Git Bash.
 
