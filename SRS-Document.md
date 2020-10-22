@@ -242,6 +242,9 @@ Notably, our program does not have a variety of actors, only the general user pr
 | Revision History   | TBD        |
 
 ### Section 4: Supporting Material
+* [Abstract Program Flowchart](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Abstract-Program-Flowchart)
+  * Lays out the basic structure of the main method
+  * Also, a good jumping off point for creating classes
 * [Dot Language Notes](https://github.com/AVanDeBrook/c-dependency-graph/wiki/The-DOT-Language-Notes)
   * Important for designing the parser and creating an example format for the graphs
 * [Parser Design](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Parser-Design)
