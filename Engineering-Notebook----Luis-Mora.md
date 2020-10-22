@@ -1,6 +1,6 @@
 # Engineering Notebook -- Luis Mora
 
-## 10/22/2020
+## 10/19/2020 - 10/23/2020
  * have been working on changing the design of graph - node to node - edge
  * merged second draft of parser --- parser absorbed job of graph manipulator
  * graph objects were removed and will be handled with Node and Edge type array lists
