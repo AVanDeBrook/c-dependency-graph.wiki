@@ -40,3 +40,6 @@ To open and use the tool to resolve merge conflicts:
 ```bash
 git mergetool
 ```
+
+## Setting Up Gradle for Testing
+* See https://github.com/AVanDeBrook/c-dependency-graph/wiki/How-to-Configure-Gradle-on-Eclipse
