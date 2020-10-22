@@ -1,6 +1,11 @@
 # Engineering Notebook
 ## Specific Events
 
+### 10/22 - Standup Meeting
+* What I did: Effectively finished first version of Parser. Now reads every file and creates corresponding nodes and edges.
+* What I am doing: Documenting the "flow" of the project, basically creating flow charts for each class/function, so it's easier to pick up on what it's doing. Grouping nodes in respective modules.
+* What I am doing next: Figuring out how to write test cases for the Parser.
+
 ### 10/20
 * Manipulator Design:
   * Separate nodes into module in parser
