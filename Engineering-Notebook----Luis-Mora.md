@@ -5,6 +5,7 @@
  * merged second draft of parser --- parser absorbed job of graph manipulator
  * graph objects were removed and will be handled with Node and Edge type array lists
  * handling edge cases with aaron for module prefixes --- ex/ RTOS functions do not follow the XXX_function naming convention
+ * removed duplicate nodes from global arraylist
  * am and will work on finishing parser with team
 
 ## 10/12/20 - 10/17/20
