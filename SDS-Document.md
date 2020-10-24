@@ -131,4 +131,4 @@ Errors detected by the program will result in exceptions raised in their respect
 The formal specification of the Dot Language can be found here: https://www.graphviz.org/doc/info/lang.html
 
 ## ***Appendix B: Manually Generated Graph***
-
+![Manually Generated Graph!](https://github.com/AVanDeBrook/c-dependency-graph/blob/master/wiki/images/XXXX.png)
