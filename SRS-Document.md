@@ -10,6 +10,11 @@
 * **Samantha Shultz**
 * **Aaron Van De Brook**
 
+| Version/Author      | Date |
+|    :----:   |    :----:   |
+| 1.0      | 10.1.20      |
+| 2.0      | 10.24.20      |
+
 ***Contents of this Document***
 * [**Introduction**](#section-1-introduction)
   * [System to be Produced](#system-to-be-produced)
@@ -37,8 +42,7 @@
 #### System to be Produced
 A system that has the capability to create visual representations of the dependencies between modules to reduce the amount of work necessary to refactor modules. The system shall generate dependency graphs based on Graphviz dot file(s).
 #### Applicable Standards
-  * Open JDK must be 14 or later
-  * Must run with Windows
+  * None
 ### Definitions, Acronyms, and Abbreviations
   * Doxygen - a documentation generator, a tool for writing software reference documentation
   * Hardcode - fix (data or parameters) in a program in such a way that they cannot be altered without modifying the program
@@ -51,15 +55,11 @@ A system that has the capability to create visual representations of the depende
   * The user will run with Windows
 #### Stakeholders
   * Jianhua Liu (Customer) - Wants to clean up personal research code, and plans to use this program to help with that
-  * Ilhan Akbas (Senior Management) - Comes from a professor standpoint, wants success of group
-  * Shafagh Jafer (Senior Management) - Comes from a professor standpoint, wants success of group
+
 #### Event Table
 
-| Event Name      | External Stimuli | External Responses     | Internal Data and State     |
-|    :----:   |    :----:   |    :----:   |    :----:   |
-| Gives a Single File      | Command line argument       | Produce dependency graph   | Single file passes to the reader class   |
-| Gives a Folder of Files   | Command line argument        | Produce dependency graph      | Name of directory passes to the reader class      |
-| Gives Wrong File(s)   | Command line argument        | Inform user of wrong file input      | Reader class will return back to Manager class      |
+  * This is not an event driven program.
+
 #### Use Case Diagram
 ![Use Case Diagram](https://github.com/AVanDeBrook/c-dependency-graph/blob/master/wiki/images/UseCaseDiagram.png)
 #### Use Case Descriptions
