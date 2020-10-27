@@ -11,8 +11,7 @@
 * Correct Java version was not installed, all fixed now
 ## Calendar Events
 ### 10/27/20
-* Worked with Cori to complete SDS
-- Just need to add Use Case Diagram
+* Worked with Cori to complete SDS (just need to add Use Case Diagram)
 * Completed SDS
 * Before completion of sprint on 10/29, need to finish #37 (Group Private vs Public Functions)
 ### 10/22/20
