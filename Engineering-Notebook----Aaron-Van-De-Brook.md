@@ -1,6 +1,15 @@
 # Engineering Notebook
 ## Specific Events
 
+### 10/27 - Standup Meeting
+* What I did: Wrote code to split nodes into modules
+* What I am doing: Writing up graphical documentation
+* What I am doing next: Sprint demo presentation
+
+### 10/23
+* Created module class, wrote some code to split nodes into modules.
+* No other problems encountered.
+
 ### 10/22 - Standup Meeting
 * What I did: Effectively finished first version of Parser. Now reads every file and creates corresponding nodes and edges.
 * What I am doing: Documenting the "flow" of the project, basically creating flow charts for each class/function, so it's easier to pick up on what it's doing. Grouping nodes in respective modules.
