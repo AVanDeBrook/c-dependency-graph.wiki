@@ -1,5 +1,18 @@
 # Engineering Notebook -- Corrina Del Greco
 
+### 10/27/2020
+* Reviewed Luis' PR
+* Began work on removing edges story
+
+### 10/26/2020
+* Completed peer evaluation
+
+### 10/24/2020
+* Worked with Sam to...
+   * Update SRS wiki based on feedback from Liu and Tayler
+   * Create new use case diagram
+   * Add images to documentation
+
 ### 10/22/2020
 * Worked with Sam to update SDD Wiki based on feedback from Liu and Tayler
 * Wrote and assigned stories for remaining work on Parser, documentation work
