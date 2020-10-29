@@ -10,6 +10,10 @@
 * After pulling all code, I kept getting error "String cannot be resolved to a type"
 * Correct Java version was not installed, all fixed now
 ## Calendar Events
+### 10/29/20
+* Finished grouping private and public functions by checking for capitalization after the "_"
+* Completed sprint demo ppt and made notes
+* Final touchups on V2 of SDS and SRS
 ### 10/27/20
 * Worked with Cori to complete SDS (just need to add Use Case Diagram)
 * Completed SDS
