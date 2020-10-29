@@ -2,7 +2,7 @@
 
 ### 10/29/2020
 * Discussed removing inter-module edges with Luis
-* Fixed PR and merged it
+   * Made changes to PR and merged it
 * Prepped for Sprint 2 demo
    * Worked with Sam to make slides
    * Wrapped up work on documents, put Aaron's diagrams in there and made .docx versions
