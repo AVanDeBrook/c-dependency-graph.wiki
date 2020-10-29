@@ -42,7 +42,7 @@
 #### System to be Produced
 A system that has the capability to create visual representations of the dependencies between modules to reduce the amount of work necessary to refactor modules. The system shall generate dependency graphs based on Graphviz dot file(s).
 #### Applicable Standards
-  * None
+None
 ### Definitions, Acronyms, and Abbreviations
   * Doxygen - a documentation generator, a tool for writing software reference documentation
   * Hardcode - fix (data or parameters) in a program in such a way that they cannot be altered without modifying the program
@@ -54,10 +54,10 @@ A system that has the capability to create visual representations of the depende
   * The user has generated the Doxygen dot file(s)
   * The user will run with Windows
 #### Stakeholders
-  * Jianhua Liu (Customer) - Wants to clean up personal research code before making it open source, plans to use this program to help with that
+Jianhua Liu (Customer) - Wants to clean up personal research code before making it open source, plans to use this program to help with that
 
 #### Event Table
-  * This is not an event driven program.
+This is not an event driven program.
 
 #### Use Case Diagram
 ![Use Case Diagram](https://github.com/AVanDeBrook/c-dependency-graph/blob/master/wiki/images/UseCaseDiagram.png)
