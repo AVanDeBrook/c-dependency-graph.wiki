@@ -1,6 +1,19 @@
 # Engineering Notebook
 ## Specific Events
 
+### 10/29 - Standup/Demo
+* Did: Created flowcharts for most of the functions in the project
+* Doing: Generating graph images and creating wiki pages for them (will link individual nodes to other graphs eventually)
+* Next: Sprint 3 planning, Designing GraphWriter
+
+### 10/29
+* Fixed case sensitivity when creating and adding nodes to modules
+* Generated images for graphs
+
+### 10/28
+* Created graphs for major functions in the project.
+* Minor functions (like search functions) still need graphs, but they almost all do a variation of a linear search algorithm
+
 ### 10/27 - Standup Meeting
 * What I did: Wrote code to split nodes into modules
 * What I am doing: Writing up graphical documentation
