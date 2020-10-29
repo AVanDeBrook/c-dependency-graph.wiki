@@ -13,7 +13,7 @@
 | Version/Author      | Date |
 |    :----:   |    :----:   |
 | 1.0      | 10.1.20      |
-| 2.0      | 10.24.20      |
+| 2.0      | 10.29.20      |
 
 ***Contents of this Document***
 * [**Introduction**](#section-1-introduction)
@@ -54,7 +54,7 @@ A system that has the capability to create visual representations of the depende
   * The user has generated the Doxygen dot file(s)
   * The user will run with Windows
 #### Stakeholders
-  * Jianhua Liu (Customer) - Wants to clean up personal research code, and plans to use this program to help with that
+  * Jianhua Liu (Customer) - Wants to clean up personal research code before making it open source, plans to use this program to help with that
 
 #### Event Table
   * This is not an event driven program.
@@ -62,11 +62,11 @@ A system that has the capability to create visual representations of the depende
 #### Use Case Diagram
 ![Use Case Diagram](https://github.com/AVanDeBrook/c-dependency-graph/blob/master/wiki/images/UseCaseDiagram.png)
 #### Use Case Descriptions
-Notably, our program does not have a variety of actors, only the general user provides a value through the command line to the program. This command line argument provides either a single DOT file or a directory containing DOT files. Internally, these are manipulated into something that dot may create a desirable output image of. At a high level, program sequence can be viewed sequentially (predictably from one class to the next), but the Manager will serve as an intermediary between classes so that they do not pass data directly between the two. For readability purposes, the Use Case Diagram does not include this detail.
+Notably, our program does not have a variety of actors, only the general user provides a value through the command line to the program. This command line argument provides either a single .dot file or a directory containing .dot files. Internally, these are manipulated into something that Dot may create a desirable output image of. At a high level, program sequence can be viewed sequentially (predictably from one class to the next), but the Manager will serve as an intermediary between classes. For readability purposes, the Use Case Diagram does not include this detail.
   * Use Case: User gives single file argument to program through command line. Configurator accepts this.
   * Use Case: User gives directory argument to program through command line. Configurator accepts this.
   * Use Case: Configurator gives a file path to the Reader.
-  * Use Case: Reader reads the dot file(s) at the file path and provides the file contents to Parser.
+  * Use Case: Reader reads the .dot file(s) at the file path and provides the file contents to Parser.
   * Use Case: The Parser creates graph objects from the file contents, and removes and adds connections as needed.
   * Use Case: The final graph objects are provided to the Writer.
   * Use Case: The Writer writes a file which Dot can create a visual image of as output.
@@ -251,5 +251,5 @@ Notably, our program does not have a variety of actors, only the general user pr
   * Parser is complex and easy to screw up, so having a detailed and thorough design will prevent future pains
 * [Dot Language Notes](https://github.com/AVanDeBrook/c-dependency-graph/wiki/The-DOT-Language-Notes)
   * Formal language definition of dot
-  * Influences the design of the parser and writer, both need to conform to dot's language specification
+  * Influences the design of the parser and writer, both need to conform to Dot's language specification
 
