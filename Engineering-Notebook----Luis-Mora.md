@@ -6,7 +6,7 @@
  * Found a mistake within my code that would lead to problems later on --- nodes are unique in the global array but not their ids
    * fixed this by giving unique ids to nodes before adding to the global array
    * fixed that the edge clean up function relies on the global node array being fixed already -- order matters
- * testing module's toString function led to the discovery of similar names (difference is UPPER/LOWER case)
+ * testing module's toString function led to the discovery of similar module names (difference is UPPER/LOWER case)
  * found out that the number of nodes in the project are a lot less than previously thought (300s vs 1200s)
 
 ## 10/19/2020 - 10/23/2020
