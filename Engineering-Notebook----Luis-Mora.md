@@ -15,7 +15,8 @@
    * probably running doxygen again
    * it has not been done since aaron rewrote the modules according to convention
  * found out that the number of nodes in the project are a lot less than previously thought (300s vs 1200s)
- * starting to look at logger examples in java to implement in sprint 3
+ * starting to look at logger examples in java to implement in sprint 3 
+   * sprint 3 should add a -o and -v to the configurator and log appropriately
 
 ## 10/19/2020 - 10/23/2020
  * have been working on changing the design of graph - node to node - edge
