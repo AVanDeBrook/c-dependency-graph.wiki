@@ -132,3 +132,37 @@ The formal specification of the Dot Language can be found here: https://www.grap
 
 ## ***Appendix B: Manually Generated Graph***
 ![Manually Generated Graph!](https://github.com/AVanDeBrook/c-dependency-graph/blob/master/wiki/images/ManuallyGeneratedGraph.png)
+
+## ***Appendix C: Module Diagrams***
+### Manager
+![](https://github.com/AVanDeBrook/c-dependency-graph/blob/master/wiki/images/flowcharts/manager-flowchart.png)
+
+### Configurator
+#### Command Arguments
+![](https://github.com/AVanDeBrook/c-dependency-graph/blob/master/wiki/images/flowcharts/Configurator/cmd-args.png)
+#### Process Directory
+![](https://github.com/AVanDeBrook/c-dependency-graph/blob/master/wiki/images/flowcharts/Configurator/process-directory.png)
+#### Process Single File
+![](https://github.com/AVanDeBrook/c-dependency-graph/blob/master/wiki/images/flowcharts/Configurator/process-single-file.png)
+
+### Reader
+#### Is Dot File
+![](https://github.com/AVanDeBrook/c-dependency-graph/blob/master/wiki/images/flowcharts/Reader/is-dot-file.png)
+#### Read Directory
+![](https://github.com/AVanDeBrook/c-dependency-graph/blob/master/wiki/images/flowcharts/Reader/read-directory.png)
+#### Read Single File
+![](https://github.com/AVanDeBrook/c-dependency-graph/blob/master/wiki/images/flowcharts/Reader/read-single-file.png)
+#### Read
+![](https://github.com/AVanDeBrook/c-dependency-graph/blob/master/wiki/images/flowcharts/Reader/read.png)
+
+### Parser
+#### Clean Edge Collection
+![](https://github.com/AVanDeBrook/c-dependency-graph/blob/master/wiki/images/flowcharts/Parser/clean-edge-collection.png)
+#### Look Ahead
+![](https://github.com/AVanDeBrook/c-dependency-graph/blob/master/wiki/images/flowcharts/Parser/look-ahead.png)
+#### Parse All
+![](https://github.com/AVanDeBrook/c-dependency-graph/blob/master/wiki/images/flowcharts/Parser/parse-all.png)
+#### Parse Single
+![](https://github.com/AVanDeBrook/c-dependency-graph/blob/master/wiki/images/flowcharts/Parser/parse-single.png)
+#### Tokenize
+![](https://github.com/AVanDeBrook/c-dependency-graph/blob/master/wiki/images/flowcharts/Parser/tokenize.png)
