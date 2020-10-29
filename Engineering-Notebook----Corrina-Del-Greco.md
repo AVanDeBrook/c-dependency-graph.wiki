@@ -1,5 +1,17 @@
 # Engineering Notebook -- Corrina Del Greco
 
+### 10/29/2020
+* Discussed removing inter-module edges with Luis
+* Fixed PR and merged it
+* Prepped for Sprint 2 demo
+   * Worked with Sam to make slides
+   * Wrapped up work on documents, put Aaron's diagrams in there and made .docx versions
+   * Worked with team to make sure all stories in PR merged
+
+### 10/28/2020
+* Put removing edges story into PR
+* Worked with Sam on her story (sorting private/public functions)
+
 ### 10/27/2020
 * Reviewed Luis' PR
 * Began work on removing edges story
