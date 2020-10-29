@@ -9,12 +9,13 @@
    * fixed that the edge clean up function -- it relies on the global node array being fixed already -- order matters
  * testing module's toString function led to the discovery of similar module names (difference is UPPER/LOWER case)
    * confirmed to be (diag/algo/cans) cfg files
-   * needs a fix
+   * fixed
  * private functions have not been renamed by doxygen to reflect upper/lowercase convention 
    * needs a fix 
    * probably running doxygen again
    * it has not been done since aaron rewrote the modules according to convention
  * found out that the number of nodes in the project are a lot less than previously thought (300s vs 1200s)
+ * starting to look at logger examples in java to implement in sprint 3
 
 ## 10/19/2020 - 10/23/2020
  * have been working on changing the design of graph - node to node - edge
