@@ -1,5 +1,8 @@
 # Engineering Notebook -- Corrina Del Greco
 
+### 11/1/2020
+* Experimented with implementation the Parser using maps instead of array lists
+
 ### 10/29/2020
 * Discussed removing inter-module edges with Luis
    * Made changes to PR and merged it
