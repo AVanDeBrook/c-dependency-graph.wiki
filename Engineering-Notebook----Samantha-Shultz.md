@@ -10,6 +10,9 @@
 * After pulling all code, I kept getting error "String cannot be resolved to a type"
 * Correct Java version was not installed, all fixed now
 ## Calendar Events
+### 11/03/20
+* Beginning of Sprint 3
+* Need to work with group to update sprint backlog and assign team members to tasks
 ### 10/29/20
 * Finished grouping private and public functions by checking for capitalization after the "_"
 * Completed sprint demo ppt and made notes
