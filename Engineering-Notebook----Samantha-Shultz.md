@@ -10,6 +10,12 @@
 * After pulling all code, I kept getting error "String cannot be resolved to a type"
 * Correct Java version was not installed, all fixed now
 ## Calendar Events
+### 11/05/20
+* Update Sprint backlog
+* Assigned tasks to members
+* Discussed paper and goals for sprint
+* Need to get format for paper and start with basics on it
+* Need to start working on Writer
 ### 11/03/20
 * Beginning of Sprint 3
 * Need to work with group to update sprint backlog and assign team members to tasks
