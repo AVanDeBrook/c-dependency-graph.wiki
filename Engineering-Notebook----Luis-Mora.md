@@ -1,5 +1,8 @@
 # Engineering Notebook -- Luis Mora
 
+## 11/2/20 - 11/6/20
+ * investigating examples of Logger implementations in Java
+
 ## 10/26/2020 - 10/29/2020
  * Reviewed code
  * Recommended changes to Corrina's branch to optimize code
