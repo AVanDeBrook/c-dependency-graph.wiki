@@ -1,7 +1,7 @@
 # Engineering Notebook
 ## Specific Events
 
-### 11/05 - Standup/Demo
+### 11/05 - Standup
 * Did: Configured Javadoc settings and generated Javadoc web pages
 * Doing: PR needs to be approved, then add pages to the repo web page (github.io)
 * Next: GraphWriter design/implementation
