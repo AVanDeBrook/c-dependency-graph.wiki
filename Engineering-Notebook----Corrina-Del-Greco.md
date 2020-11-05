@@ -1,5 +1,11 @@
 # Engineering Notebook -- Corrina Del Greco
 
+### 11/3/2020
+* Map implementation instead of array lists
+   * We can add to and retrieve from maps way easier than array lists, eliminate looping all the time
+   * Challenge: What do we use as the key? Node label? Module? What would be a useful key depends on what part of the parser you're doing
+   * Another thing to look into: Aaron said there's memory concerns. Using Integers as keys would be better, but not as useful 
+
 ### 11/1/2020
 * Experimented with implementation the Parser using maps instead of array lists
 
