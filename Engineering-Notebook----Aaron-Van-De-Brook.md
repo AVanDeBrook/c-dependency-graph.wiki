@@ -1,6 +1,15 @@
 # Engineering Notebook
 ## Specific Events
 
+### 11/05 - Standup/Demo
+* Did: Configured Javadoc settings and generated Javadoc web pages
+* Doing: PR needs to be approved, then add pages to the repo web page (github.io)
+* Next: GraphWriter design/implementation
+
+### 11/05
+* Javadoc does not document private or protected functions in normal classes
+  * Need to set Gradle's options.showAll() option to document private/protected functions and attributes
+
 ### 10/29 - Standup/Demo
 * Did: Created flowcharts for most of the functions in the project
 * Doing: Generating graph images and creating wiki pages for them (will link individual nodes to other graphs eventually)
