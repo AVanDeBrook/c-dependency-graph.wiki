@@ -1,6 +1,11 @@
 # Engineering Notebook
 ## Specific Events
 
+### 11/06
+* Set up basics of the GraphWriter class
+* Need to come up with an order of operations to setup each portion of the graph
+
+
 ### 11/05 - Standup
 * Did: Configured Javadoc settings and generated Javadoc web pages
 * Doing: PR needs to be approved, then add pages to the repo web page (github.io)
