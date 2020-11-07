@@ -7,7 +7,7 @@
    * tried avoiding using the root logger -- now facing issues of double printing as a result
    * removed the root logger successfully 
  * adding a logger implementation to the Configurator caused some tests to fail
-   *surrounded code with try catch to allows tests to pass
+   * surrounded code with try catch to allows tests to pass
 
 ## 10/26/2020 - 10/29/2020
  * Reviewed code
