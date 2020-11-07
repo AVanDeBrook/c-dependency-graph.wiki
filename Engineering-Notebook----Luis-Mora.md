@@ -4,6 +4,7 @@
  * investigating examples of Logger implementations in Java
  * root handler is giving issues in setting a level for the other loggers.
    * trying to figure out how to use the root handler for loggers
+   * tried avoiding using the root logger -- now facing issues of double printing as a result
 
 ## 10/26/2020 - 10/29/2020
  * Reviewed code
