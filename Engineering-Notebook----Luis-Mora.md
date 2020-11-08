@@ -8,6 +8,7 @@
    * removed the root logger successfully 
  * adding a logger implementation to the Configurator caused some tests to fail
    * surrounded code with try catch to allows tests to pass
+ * current implementation of logger has a behavior in which the verbosity should be the first argument passed to have information about configurator printed
 
 ## 10/26/2020 - 10/29/2020
  * Reviewed code
