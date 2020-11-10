@@ -1,6 +1,16 @@
 # Engineering Notebook
 ## Specific Events
 
+### 11/10
+* GraphWriter notes:
+  * Modules are organized into subgraphs, functions within those modules are organized into public/private function sections, which are implemented as subgraphs within the aforementioned subgraph (yes, that's valid)
+  * Thinking of taking a step-by-step approach (this will make it easier to think of instead of thinking about everything at once):
+    1. Write graph with only public subgraphs of each module
+    2. Write graph with public and private subgraphs
+    3. Write graph with public and private subgraphs contained in their module subgraphs
+    4. Write graph with modules and connections
+    5. Add in styles to make graphs more readable (and prettier, e.g. font families, font sizes, node shapes, etc.)
+
 ### 11/06
 * Set up basics of the GraphWriter class
 * Need to come up with an order of operations to setup each portion of the graph
