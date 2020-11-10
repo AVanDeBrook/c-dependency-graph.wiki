@@ -17,6 +17,9 @@
    * Read over notes made by Professor
    * Went back over SRS/SDS to see what exactly we can use in our paper
    * Read some other conference papers to get an idea of what it should look like
+   * Plan to start working on this and getting chunks done each week
+* Went over Luis' new code
+   * Basic logger implementation
 ### 11/05/20
 * Update Sprint backlog
 * Assigned tasks to members
