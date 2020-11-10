@@ -5,8 +5,10 @@
    * Ported template from Canvas to Google doc so team can work on it
    * Modified prewritten paragraph descriptions where they were not applicable to our project
    * Outlined tests in 4.1 execution plan based on demo criteria from stories
-      * Question for team/stakeholders: What does a test case look like? Not shown in template
+      * Question: What should test case look like? Not shown in template
    * Listed requirements from SRS in 5.1 Traceability Matrix, linked to corresponding test cases
+   * Wrote about risks/contingencies
+   * Wrote about testing environment
 
 ### 11/3/2020
 * Map implementation instead of array lists
