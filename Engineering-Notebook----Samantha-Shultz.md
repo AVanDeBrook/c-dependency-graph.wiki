@@ -10,6 +10,13 @@
 * After pulling all code, I kept getting error "String cannot be resolved to a type"
 * Correct Java version was not installed, all fixed now
 ## Calendar Events
+### 11/10/20
+* Worked on Test Plan V1
+   * Struggled a bit with figuring out what exactly to say under each section. This is hard because it is very business oriented and we are in a class
+* Imported Conference Paper layout into a document into our shared google drive
+   * Read over notes made by Professor
+   * Went back over SRS/SDS to see what exactly we can use in our paper
+   * Read some other conference papers to get an idea of what it should look like
 ### 11/05/20
 * Update Sprint backlog
 * Assigned tasks to members
