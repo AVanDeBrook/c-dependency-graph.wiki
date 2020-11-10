@@ -6,6 +6,7 @@
 * Understand dot language
 * Understand and how to work with a Parser
 * Using information learned in a previous course and actually implementing it in code (Hashmaps)
+* How tokenizing works
 ## Roadblocks Encountered 
 * After pulling all code, I kept getting error "String cannot be resolved to a type"
 * Correct Java version was not installed, all fixed now
