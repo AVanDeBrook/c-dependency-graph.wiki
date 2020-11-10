@@ -20,6 +20,8 @@
    * Plan to start working on this and getting chunks done each week
 * Went over Luis' new code
    * Basic logger implementation
+* Went over Aaron's code and approved changes, it can now be merged
+   * Add/Generate Javadoc pages
 ### 11/05/20
 * Update Sprint backlog
 * Assigned tasks to members
