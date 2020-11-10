@@ -9,6 +9,7 @@
 ## Roadblocks Encountered 
 * After pulling all code, I kept getting error "String cannot be resolved to a type"
 * Correct Java version was not installed, all fixed now
+* Finding the line between class/real life Scrum procedures
 ## Calendar Events
 ### 11/10/20
 * Worked on Test Plan V1
@@ -24,35 +25,53 @@
    * Add/Generate Javadoc pages
 ### 11/05/20
 * Update Sprint backlog
+   * Ensure all things from backlog are moved to Sprint backlog and ensure nothing is missing
 * Assigned tasks to members
+   * Give each member different story cards to work on
 * Discussed paper and goals for sprint
+   * Professor said he would sent us these notes and references
 * Need to get format for paper and start with basics on it
 * Need to start working on Writer
 ### 11/03/20
 * Beginning of Sprint 3
 * Need to work with group to update sprint backlog and assign team members to tasks
+   * Need to make sure we do this first to ensure everyone has something to work on
 ### 10/29/20
-* Finished grouping private and public functions by checking for capitalization after the "_"
-* Completed sprint demo ppt and made notes
+* Finished grouping private and public functions
+   * This is done by checking for capitalization after the "_"
+* Completed sprint demo ppt 
+   * We made notes so that we can improve next sprint
+   * Need to add more pictures
+   * Need to make it as if the people we are presenting to don't know the details of our product
 * Final touchups on V2 of SDS and SRS
 ### 10/27/20
-* Worked with Cori to complete SDS (just need to add Use Case Diagram)
+* Worked with Cori to complete SDS 
+   * It is almost done, just need to add Use Case Diagram
+   * Once Use Case is added, we can generate docx
 * Completed SDS
+   * It is done and just needs to be convereted to docx
 * Before completion of sprint on 10/29, need to finish #37 (Group Private vs Public Functions)
 ### 10/22/20
 * Worked with Corrina to make a V2 of SDD
+   * Used the notes given from V1
 * Worked to also update story cards 
 * Plan to work tomorrow on grouping modules and sorting
 ### 10/20/20
-* Wrote code that uses hash maps instead of 2D arrays for key value pairs (Retrieves a value from a map much faster than original code that went through each line and it does not require index work)
+* Wrote code that uses hash maps instead of 2D arrays for key value pairs 
+   * Retrieves a value from a map much faster than original code 
+   * Original code went through each line and it does not require index work
 * Automatic code formatter got set-up on my Eclipse
 ### 10/15/20
 * Learn lexer/parser and reading lines of dot files
+   * Worked with Corrina to understand this better
 * Working on using HashMaps to be able to search for keys and values rather than running through each line of code
+   * Learned HashMaps in a previous class that we think will help with this project
 ### 9/27/20 -> 10/13/20
-* Work on reader class; read a single file and read a directory
+* Work on reader class
+   * It can now read a single file and read a directory
 * Finished working on reader class with Corrina
 * Finishing SRS before due date
+   * It is almost done, just needs particular diagrams
 * Finishing SDS before due date
 * Understand Dot Language (using https://www.graphviz.org/doc/info/lang.html)
 * Understand how Parser will work
