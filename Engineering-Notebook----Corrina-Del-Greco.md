@@ -1,5 +1,13 @@
 # Engineering Notebook -- Corrina Del Greco
 
+### 11/10/2020
+* Worked on Test Plan V1
+   * Ported template from Canvas to Google doc so team can work on it
+   * Modified prewritten paragraph descriptions where they were not applicable to our project
+   * Outlined tests in 4.1 execution plan based on demo criteria from stories
+      * Question for team/stakeholders: What does a test case look like? Not shown in template
+   * Listed requirements from SRS in 5.1 Traceability Matrix, linked to corresponding test cases
+
 ### 11/3/2020
 * Map implementation instead of array lists
    * We can add to and retrieve from maps way easier than array lists, eliminate looping all the time
