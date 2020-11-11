@@ -1,5 +1,22 @@
 # Engineering Notebook -- Corrina Del Greco
 
+
+### 11/11/2020
+* Worked with Luis on logger
+   * Answered Luis question: what levels are needed? when should they be used?
+      * Researched it online
+      * SEVERE should be rare, only for when the app breaks and can't recover
+      * WARNING means something didn't work as expected or may be concerning but the app can continue on
+      * INFO is for things the user might want to know (which I think anything that would go in CONFIG could go in INFO)
+      * FINE/FINER/FINEST is for debugging/tracing, but we probably don't need all 3, just FINE
+      * Output that is always necessary to get to the user doesn't fit in the logger scheme and should use System.out.println
+         * Reasoning: SEVERE would always show, but if it's expected functionality then it's not broken. INFO could get muted if the user sets the logging level too high
+   * Changed all of the logging levels to match this^
+   * Updated the help menu
+* Cleaned up sprint board
+   * Closed stories in the done column
+   * Wrote stories for final doc submittal
+
 ### 11/10/2020
 * Worked on Test Plan V1
    * Ported template from Canvas to Google doc so team can work on it
