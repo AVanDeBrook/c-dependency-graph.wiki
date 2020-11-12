@@ -12,6 +12,19 @@
 * Correct Java version was not installed, all fixed now
 * Finding the line between class/real life Scrum procedures
 ## Calendar Events
+### 11/12/20
+* Worked on Conference Paper
+   * Went through SRS and SDS to see what could be put into it
+   * Added some graphs and am working on citations
+   * Need to format paper to example given by Prof
+   * Wrote some draft sections that will need editing and reviewing
+   * Plan to have formatting better done and style of paper 
+* Went over Aaron's drafted code for the graph writer class
+   * It isn't complete but it is working for the public function nodes
+   * Also appreciate his added template system which does make it easier for me to understand the DOX syntax better
+* Went over changes to sprint backlog with Corrina and assigned us to some more tasks
+   * V3 for SRS, SDS
+   * V2 for Test Plan
 ### 11/10/20
 * Worked on Test Plan V1
    * Struggled a bit with figuring out what exactly to say under each section. This is hard because it is very business oriented and we are in a class
