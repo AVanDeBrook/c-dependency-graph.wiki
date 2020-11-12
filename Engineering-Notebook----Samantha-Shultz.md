@@ -27,7 +27,8 @@
    * V2 for Test Plan
 * Went over test cases with Corrina
    * Test cases for verbosity 
-   * Added to the Lexer test cases the getValue()
+   * Added to the Lexer test cases the getValue() (this has been pushed)
+   * Went over Corrina's added test cases in the Reader class to check for exceptions and if null
 ### 11/10/20
 * Worked on Test Plan V1
    * Struggled a bit with figuring out what exactly to say under each section. This is hard because it is very business oriented and we are in a class
