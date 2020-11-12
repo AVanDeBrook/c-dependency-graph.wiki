@@ -27,6 +27,7 @@
    * V2 for Test Plan
 * Went over test cases with Corrina
    * Test cases for verbosity 
+   * Added to the Lexer test cases the getValue()
 ### 11/10/20
 * Worked on Test Plan V1
    * Struggled a bit with figuring out what exactly to say under each section. This is hard because it is very business oriented and we are in a class
