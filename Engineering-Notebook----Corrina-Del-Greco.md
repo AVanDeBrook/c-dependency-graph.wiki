@@ -3,11 +3,13 @@
 ### 11/12/2020
 * Got tests further to completion
    * Added tests for Reader
-      * Question: how to test that the string version of the file is correct? Maybe make a dummy file with one line in it to test
+      * Question: how to test that the string version of the file contents is correct? Maybe make a dummy file with one line in it to test
       * Checked for null returns
    * Added tests for Configurator
-      * Test stubs for each level of logging verbosity, TODOs inside because we'll have to check the output somehow. Probably should be wait until after we finish the log file writing so that we can just read the file and look for FINE, INFO, etc
-      * -o and -L flags left with TODOs because the functionality isn't in the app yet
+      * Test stubs for each level of logging verbosity
+         * TODOs inside because we'll have to check the output somehow. Probably should be wait until after we finish the log file writing so that we can just read the file and look for FINE, INFO, etc
+      * Test stubs for -o and -L
+         * TODOs because the functionality isn't in the app yet
    * Deleted test file for Manager -- it was unused, and I don't think that there is anything to test in Manager?
 * Starting work on testing the Parser
 
