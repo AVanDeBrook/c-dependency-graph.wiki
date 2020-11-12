@@ -1,5 +1,13 @@
 # Engineering Notebook -- Luis Mora
-
+## 11/9/20 - 11/13/20
+ * Implemented the -L functionality for the configurator
+   * used a filehandler 
+   * there was a problem (race?) trying to use filehandler on the fly 
+      * sometimes the filehandler was not created when setting level
+   * found a way to format log files 
+   * figured out how to modify gradle's clean function to remove log files
+ * Corrina helped me establish better levels for logger and in better places
+ * fixed bug that was introduced in the configurator
 ## 11/2/20 - 11/6/20
  * investigating examples of Logger implementations in Java
  * root handler is giving issues in setting a level for the other loggers.
