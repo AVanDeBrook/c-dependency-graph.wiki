@@ -1,6 +1,14 @@
 # Engineering Notebook
 ## Specific Events
 
+### 11/12 Standup
+* Did: GraphWriter - Set up template system and enough to get an initial graph image generated
+* Doing: GraphWriter - Setting up edge definition generation
+* Next: Some kind of class/script to automatically run dot on the graph that was created by the GraphWriter (ascii text file)
+
+### 11/12
+* 4/5 of the steps for GraphWriter are done. Need to make sure that node IDs vs node labels won't cause problems when creating the edge definitions.
+
 ### 11/10
 * GraphWriter notes:
   * Modules are organized into subgraphs, functions within those modules are organized into public/private function sections, which are implemented as subgraphs within the aforementioned subgraph (yes, that's valid)
