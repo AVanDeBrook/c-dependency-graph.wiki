@@ -25,6 +25,8 @@
 * Went over changes to sprint backlog with Corrina and assigned us to some more tasks
    * V3 for SRS, SDS
    * V2 for Test Plan
+* Went over test cases with Corrina
+   * Test cases for verbosity 
 ### 11/10/20
 * Worked on Test Plan V1
    * Struggled a bit with figuring out what exactly to say under each section. This is hard because it is very business oriented and we are in a class
