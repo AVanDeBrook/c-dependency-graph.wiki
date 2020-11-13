@@ -7,7 +7,8 @@
 * Next: Some kind of class/script to automatically run dot on the graph that was created by the GraphWriter (ascii text file)
 
 ### 11/12
-* 4/5 of the steps for GraphWriter are done. Need to make sure that node IDs vs node labels won't cause problems when creating the edge definitions.
+* 4/5 of the steps for GraphWriter are done. Need to make sure that node IDs vs node labels won't cause problems when creating the edge definitions
+* Today I discovered Java `Stream`s and eliminated 2 `for` loops
 
 ### 11/10
 * GraphWriter notes:
