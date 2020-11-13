@@ -9,6 +9,12 @@
 ### 11/12
 * 4/5 of the steps for GraphWriter are done. Need to make sure that node IDs vs node labels won't cause problems when creating the edge definitions
 * Today I discovered Java `Stream`s and eliminated 2 `for` loops
+* Completed edge definition creation. Here's what's left to do:
+  * Add javadoc comments to GraphWriter
+  * Automatic image rendering system
+  * Fix problem with node creation
+  * Fix `__attribute__` edge case
+  * Module filtering (inclusively and exclusively)
 
 ### 11/10
 * GraphWriter notes:
