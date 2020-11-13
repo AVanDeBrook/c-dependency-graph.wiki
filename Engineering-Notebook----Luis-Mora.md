@@ -7,7 +7,10 @@
    * found a way to format log files 
    * figured out how to modify gradle's clean function to remove log files
  * Corrina helped me establish better levels for logger and in better places
- * fixed bug that was introduced in the configurator
+ * fixed bug that was introduced in the configurator -- logger should log everything while the handlers decide what to print
+ * added check for empty log file passed
+ * helped aaron with using streams to handle concatenate our lists of nodes 
+ 
 ## 11/2/20 - 11/6/20
  * investigating examples of Logger implementations in Java
  * root handler is giving issues in setting a level for the other loggers.
