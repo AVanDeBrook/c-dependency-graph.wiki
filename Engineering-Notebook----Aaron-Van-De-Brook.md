@@ -1,6 +1,16 @@
 # Engineering Notebook
 ## Specific Events
 
+### 11/13
+* GraphWriter is done and works reliably. There is thorough documentation throughout the class as well as an explanation as to its purpose at the top of the class.
+* Revealed following problems:
+  * Problem with image dpi, image tends to tear when the graph is too big (this might be fixed by using vectorized image formats, not sure though)
+  * `__attribute__` node is ignored in the parser, but never deleted. As a result it is showing up as what I am calling a rogue node (rendering outside the other modules, doesn't belong or point to any modules)
+    * Problem might that there are edges which point to the `__attribute__` node for some reason
+  * Need to implement module filtering (`{ModuleA, ModuleB} -> {ModuleC, ModuleD}` to help verify the dependencies in the graph)
+  * It seems there may be some edges that are pointing to nodes within their modules (not positive, this needs to be verified in some way)
+    * The graph is so big that there are several edges getting drawn over each other, which makes it hard to be sure whether some "internal" functions are pointing to each other
+
 ### 11/12 Standup
 * Did: GraphWriter - Set up template system and enough to get an initial graph image generated
 * Doing: GraphWriter - Setting up edge definition generation
