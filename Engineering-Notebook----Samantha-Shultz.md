@@ -11,7 +11,17 @@
 * After pulling all code, I kept getting error "String cannot be resolved to a type"
 * Correct Java version was not installed, all fixed now
 * Finding the line between class/real life Scrum procedures
+* My Eclipse not allowing me to use Junit 5 API
 ## Calendar Events
+### 11/17/20
+* Went over my pushed code with team
+   * Aaron is looking at fixing it to Junit 5
+   * Luis had a potential issue 
+       * He was worried about some grammar, but all is resolved, and code it good
+   * Corrina approved
+* Worked on paper
+   * Now it actually looks like a paper and is more organized 
+   * Still slowly adding more information into it
 ### 11/12/20
 * Worked on Conference Paper
    * Went through SRS and SDS to see what could be put into it
