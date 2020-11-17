@@ -1,6 +1,15 @@
 # Engineering Notebook
 ## Specific Events
 
+### 11/17 - Standup
+* Did: Finished graph writer, published documentation
+* Doing: Fixing issues with how the image is rendered (~3 issues so far)
+* Next: Filter functionality, automatic image render, test cases, paper
+
+### 11/17
+* Published javadocs to GitHub pages
+* Merged GraphWriter
+
 ### 11/13
 * GraphWriter is done and works reliably. There is thorough documentation throughout the class as well as an explanation as to its purpose at the top of the class.
 * Revealed following problems:
