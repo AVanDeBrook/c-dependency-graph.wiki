@@ -11,7 +11,7 @@
  * added check for empty log file passed
  * helped aaron with using streams to handle concatenate our lists of nodes 
  * Aaron's node problem could be solved by handling the creation of unwanted nodes in the cleanupNodes function and cleanupEdges function instead of dynamically (leads to complicated logic/hardcoding/null pointers)-- i'll pitch it to him in the morning - it's 1 am 
- 
+ * created a -o option for cmd line arguments
 ## 11/2/20 - 11/6/20
  * investigating examples of Logger implementations in Java
  * root handler is giving issues in setting a level for the other loggers.
