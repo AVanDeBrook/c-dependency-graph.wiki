@@ -1,5 +1,10 @@
 # Engineering Notebook -- Corrina Del Greco
 
+### 11/17/2020
+* Starting to test the Parser
+* Finishing other tests so I can PR them
+* Doing documentation this week
+
 ### 11/12/2020
 * Got tests further to completion
    * Added tests for Reader
