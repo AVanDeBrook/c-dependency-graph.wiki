@@ -58,6 +58,10 @@
  * design - should the parser make modules or the manipulator?
  * thinking of test cases for parser
 
+## Sometime in the beginning
+ * worked on configurator -- our class that handles the command line arguements
+  * tried breaking it various different ways till we came up with a solid command line handler
+ * helped create test cases for our initial classes
 
 ## Things I have learned this semester
   * Markdown
