@@ -13,6 +13,12 @@
 * Finding the line between class/real life Scrum procedures
 * My Eclipse not allowing me to use Junit 5 API
 ## Calendar Events
+### 11/19/20
+* Working on Abstract for paper
+* Going to work on other documentation just waiting on feedback
+   * Hopefully will be able to start on this during the weekend
+* Went over Luis' pushed code to update the configurator
+   * It can now be merged
 ### 11/17/20
 * Went over my pushed code with team
    * Aaron is looking at fixing it to Junit 5
