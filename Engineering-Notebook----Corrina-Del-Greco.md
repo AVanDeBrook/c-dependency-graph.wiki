@@ -1,5 +1,8 @@
 # Engineering Notebook -- Corrina Del Greco
 
+### 11/19/2020
+* Aaron caught me up on the Graphviz library issue, working on a solution together
+
 ### 11/17/2020
 * Starting to test the Parser
 * Finishing other tests so I can PR them
