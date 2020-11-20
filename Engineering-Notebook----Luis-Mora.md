@@ -1,5 +1,5 @@
 # Engineering Notebook -- Luis Mora
-## 11/9/20 - 11/13/20
+## 11/9/20 - 11/20/20
  * Implemented the -L functionality for the configurator
    * used a filehandler 
    * there was a problem (race?) trying to use filehandler on the fly 
