@@ -13,6 +13,12 @@
 * Finding the line between class/real life Scrum procedures
 * My Eclipse not allowing me to use Junit 5 API
 ## Calendar Events
+### 11/23/20
+* Created a V2 of the Test Plan
+   * Used the feedback provided and made the minor changes
+* Continued work on the paper
+   * Wrote Abstract
+   * When project gets closer to a close, we can go ahead and finish the results section
 ### 11/19/20
 * Working on Abstract for paper
 * Going to work on other documentation just waiting on feedback
