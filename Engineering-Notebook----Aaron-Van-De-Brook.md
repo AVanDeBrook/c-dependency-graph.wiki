@@ -1,6 +1,22 @@
 # Engineering Notebook
 ## Specific Events
 
+### 11/24 - Standup
+* Did: System to automatically run dot on the graph, fixed some bugs that were showing up in the graph
+* Doing: Filtering logic, graph styling
+* Next: IEEE Paper
+
+### 11/24
+* Reworking the filter functionality, filter expression is now more stable and can be used more consistently with other commands (order does not matter any more)
+* Changing filtering logic so that it actually follows the source -> destination form
+* Filtering outline:
+  1. Filter by module first
+  2. Then filter by edges whose source and destination match the form above and the expression entered
+
+### 11/23
+* Fixed problem that was causing extra node. Might be a bug in doxygen (?) the `__attribute__` compiler directive was showing up as a function for some reason, might just be a difference between the arm-none-eabi-gcc compiler and normal gcc/clang compiler
+* Also fixed problem that was causing "internal" connections to show up even after they were removed
+
 ### 11/17 - Standup
 * Did: Finished graph writer, published documentation
 * Doing: Fixing issues with how the image is rendered (~3 issues so far)
