@@ -1,7 +1,14 @@
 # Engineering Notebook -- Corrina Del Greco
 
+### 11/24/2020
+* Finished logging verbosity level tests
+   * I was concerned that I'd have to read and parse an output log file to test the verbosity level, but I found a way around that
+   * You can create an instance of the logger in the test file just like you would in any other class, and call getLevel() to see what it was set to
+      * now the test is as simple as `assertEquals(logger.getLevel(), Level.< whatever we expected it to be>);`
+   * Technically, we're not checking if it actually outputs properly. Reasoning why this is ok: We created the command line arg and handled it ourselves, so we tested that, but we did not create the logger package/library, so we don't test that. We are assuming that if we set it properly then it will log properly.
+
 ### 11/19/2020
-* Aaron caught me up on the Graphviz library issue, working on a solution together
+* Aaron caught me up on the Graphviz library issue, see his Wiki for details
 
 ### 11/17/2020
 * Starting to test the Parser
