@@ -21,7 +21,9 @@
    * When project gets closer to a close, we can go ahead and finish the results section
 * Started working on V3 of SDS and SRS
    * Used feedback given from prof
-* Need to go over pull requests
+* Went over pull requests
+   * Aaron's fix rogue node approved
+   * Aaron's Add Automatic Image Rendering System approved
 ### 11/19/20
 * Working on Abstract for paper
 * Going to work on other documentation just waiting on feedback
