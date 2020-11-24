@@ -1,6 +1,8 @@
 # Engineering Notebook -- Corrina Del Greco
 
 ### 11/24/2020
+* Reviewed Aaron's PRs
+* Made a plan with the team to work on documentation
 * Finished logging verbosity level tests
    * I was concerned that I'd have to read and parse an output log file to test the verbosity level, but I found a way around that
    * You can create an instance of the logger in the test file just like you would in any other class, and call getLevel() to see what it was set to
