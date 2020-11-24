@@ -1,6 +1,7 @@
 # Engineering Notebook -- Luis Mora
 # 11/23/20 - 
  * helped solve trim internal nodes bug and repetitive edges bug
+ * helped aaron solve more bugs
 ## 11/9/20 - 11/20/20
  * Implemented the -L functionality for the configurator
    * used a filehandler 
