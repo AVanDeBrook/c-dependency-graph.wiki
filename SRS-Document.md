@@ -116,6 +116,7 @@ Notably, our program does not have a variety of actors, only the general user pr
 | Supporting Material   | Use Case Diagram        |
 | Evaluation Method   | By running the program        |
 | Revision History   | TBD        |
+| Where to Implement   | Configurator        |
 
 | No.      | IR2 |
 | ----- | ----------------- |
@@ -126,6 +127,7 @@ Notably, our program does not have a variety of actors, only the general user pr
 | Supporting Material   | None        |
 | Evaluation Method   | By looking at printed modules and analyzing display        |
 | Revision History   | TBD        |
+| Where to Implement   | Parser        |
 
 #### 3.3 Physical Environment Requirements
 
@@ -138,6 +140,7 @@ Notably, our program does not have a variety of actors, only the general user pr
 | Supporting Material   | None        |
 | Evaluation Method   | By running the program        |
 | Revision History   | TBD        |
+| Where to Implement   | All Classes        |
 
 | No.      | PER2 |
 | ----- | ----------------- |
@@ -148,6 +151,7 @@ Notably, our program does not have a variety of actors, only the general user pr
 | Supporting Material   | None        |
 | Evaluation Method   | By running the Java version        |
 | Revision History   | TBD        |
+| Where to Implement   | All Classes        |
 
 #### 3.4 User and Human Factors Requirements
 
@@ -160,6 +164,7 @@ Notably, our program does not have a variety of actors, only the general user pr
 | Supporting Material   | None        |
 | Evaluation Method   | Run the argument in the command line        |
 | Revision History   | TBD        |
+| Where to Implement   | Configurator        |
 
 #### 3.5 Documentation Requirements
 
@@ -172,6 +177,7 @@ Notably, our program does not have a variety of actors, only the general user pr
 | Supporting Material   | None        |
 | Evaluation Method   | View generated documentation        |
 | Revision History   | TBD        |
+| Where to Implement   | All Classes        |
 
 #### 3.6 Data Requirements
 
@@ -184,6 +190,7 @@ Notably, our program does not have a variety of actors, only the general user pr
 | Supporting Material   | None        |
 | Evaluation Method   | Syntactically correct dot files        |
 | Revision History   | TBD        |
+| Where to Implement   | All Classes        |
 
 #### 3.7 Resource Requirements
 
@@ -196,17 +203,20 @@ Notably, our program does not have a variety of actors, only the general user pr
 | Supporting Material   | None        |
 | Evaluation Method   | Running the program without having to download/install any external programs        |
 | Revision History   | TBD        |
+| Where to Implement   | All Classes        |
+
 #### 3.8 Security Requirements
 
 | No.      | SR1 |
 | ----- | ----------------- |
-| Statement      | The program shall log file accesses       |
+| Statement      | The program shall have the option for log files       |
 | Source   | The Development Team        |
 | Dependency   | None        |
 | Conflicts   | None        |
 | Supporting Material   | Use Case Diagram        |
 | Evaluation Method   | Run program, read standard output        |
 | Revision History   | TBD        |
+| Where to Implement   | All Classes        |
 
 | No.      | SR2 |
 | ----- | ----------------- |
@@ -217,6 +227,7 @@ Notably, our program does not have a variety of actors, only the general user pr
 | Supporting Material   | None        |
 | Evaluation Method   | Check the code        |
 | Revision History   | TBD        |
+| Where to Implement   | Reader        |
 
 #### 3.9 Quality Assurance Requirements
 
@@ -229,6 +240,7 @@ Notably, our program does not have a variety of actors, only the general user pr
 | Supporting Material   | None        |
 | Evaluation Method   | Run program with faulty file(s)        |
 | Revision History   | TBD        |
+| Where to Implement   | Reader/Configurator        |
 
 | No.      | QA2 |
 | ----- | ----------------- |
@@ -239,6 +251,7 @@ Notably, our program does not have a variety of actors, only the general user pr
 | Supporting Material   | None        |
 | Evaluation Method   | Run program on several different computers        |
 | Revision History   | TBD        |
+| Where to Implement   | All Classes        |
 
 ### Section 4: Supporting Material
 * [Abstract Program Flowchart](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Abstract-Program-Flowchart)
