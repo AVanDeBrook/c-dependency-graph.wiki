@@ -87,9 +87,9 @@ The user will input command line arguments to control the program. There are thr
   * -h : help functions
   * -s <filename> : option to process single file with the path to file provided as argument
   * -d <directoryname> : option to process directory with path to directory provided
- * -o <outputPathName>
- * -v <levelOfVerbosity>
- * -L <nameForLogFile>
+ * -o <outputPathName> : option to specify a path with extension as the output file
+ * -v <levelOfVerbosity> : option to specify what should be logged
+ * -L <nameForLogFile> : option to specify name for a logfile
 
 ### 3.2 Outputs
 The program will output a text file formatted according to the Dot language specification (see Appendix A), which will then be processed by the Dot program and converted into an image file with a graphical representation of the dependencies between graphs that were input. The generated image will conform to the following format (Appendix B).
@@ -99,10 +99,10 @@ The program will output a text file formatted according to the Dot language spec
 ### 4.1 Software Detailed Design
 At a high level, the program flow can be viewed sequentially---that is, from one module to the next in a predictable sequence. Each module serves to perform some kind of transformation which gets the input, .dot file(s), closer to the desired output, an image of a graph.
   * ***Manager*** --- will serve as an intermediary between the modules. They do not pass information to each other; instead they give it to the Manager which will provide it to the next class in the sequence.
-  * ***Configurator*** --- This is the first module in the sequence. Here, the command-line arguments from the user are used to determine the location of a single .dot file or directory containing .dot files. A string containing either the file path or directory is passed (through the Manager) to the Reader.
+  * ***Configurator*** --- This is the first module in the sequence. Here, the command-line arguments from the user are used to determine the location of a single .dot file or directory containing .dot files. A string containing either the file path or directory is passed (through the Manager) to the Reader. The arguments can also be used to save user-named log files, set levels of verbosity, set a name for the output graph file, and print out help instructions.
   * ***Reader*** --- If a single .dot file’s path is received, that file is read. If a directory is received, every file determined to be a .dot file in that directory is read. File contents are converted to a string. A file to a string is a one-to-one relationship. These strings are collected into a list passed (through the Manager) to the Parser.
-  * ***Lexer*** --- The Lexer takes in a single line from a .dot file and creates it into a token (we call this action to "tokenize"). This gives it a type (i.e. node, edge) and it stores the rest of the string. The Parser uses the token type to know how to handle the string.
-  * ***Parser*** --- The Parser module receives a list of strings, where each string represents the contents of one DOT file. In this case, to parse means to use the string to create objects which represent the connections, modules, and nodes. Only one string (file) will be parsed at a time. The Parser will loop through the list of strings to parse them one by one and collect the resultant graph objects. It will also remove connections within the same module.
+  * ***Lexer*** --- The Lexer takes in a single line from a .dot file and interprets it as a specific type of token (we call this action to "tokenize"). This gives it a type (i.e. node, edge) and it stores the rest of the string. The Parser uses the token type to know how to handle the string.
+  * ***Parser*** --- The Parser module receives a list of strings, where each string represents the contents of one .dot file. In this case, to parse means to use the string to create objects which represent the connections, modules, and nodes. Only one string (file) will be parsed at a time. The Parser will loop through the list of strings to parse them one by one and collect the resultant graph objects. It will also remove connections within the same module.
   * ***Writer*** --- The writer takes the final modified graph objects and writes a file which Dot can create a visual image of. This is the output to the user.
 
 | Module      | In | In Data     | Out     | Out Data     |
