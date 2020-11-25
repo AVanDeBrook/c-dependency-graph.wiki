@@ -85,7 +85,7 @@ Notably, our program does not have a variety of actors, only the general user pr
 
 | No.      | FR2 |
 | ----- | ----------------- |
-| Statement      | The program shall have a way of checking if a public function is really public       |
+| Statement      | The program shall have a way of checking if a function is public or private      |
 | Source   | The Customer        |
 | Dependency   | None        |
 | Conflicts   | None        |
