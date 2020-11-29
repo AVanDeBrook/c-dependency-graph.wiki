@@ -14,6 +14,7 @@
 |    :----:   |    :----:   |
 | 1.0      | 10.1.20      |
 | 2.0      | 10.29.20      |
+| 3.0      | 11.29.20      |
 
 ***Contents of this Document***
 * [**Introduction**](#section-1-introduction)
@@ -23,7 +24,6 @@
 * [**Product Overview**](#section-2-product-overview)
   * [Assumptions](#assumptions)
   * [Stakeholders](#stakeholders)
-  * [Event Table](#event-table)
   * [Use Case Diagram](#use-case-diagram)
   * [Use Case Descriptions](#use-case-descriptions)
 * [**Specific Requirements**](#section-3-specific-requirements)
@@ -56,18 +56,17 @@ None
   * The user will run with Windows
 #### Stakeholders
 Jianhua Liu (Customer) - Wants to clean up personal research code before making it open source, plans to use this program to help with that
-
 #### Use Case Diagram
 ![Use Case Diagram](https://github.com/AVanDeBrook/c-dependency-graph/blob/master/wiki/images/UseCaseDiagram.png)
 #### Use Case Descriptions
-Notably, our program does not have a variety of actors, only the general user provides a value through the command line to the program. This command line argument provides either a single .dot file or a directory containing .dot files. Internally, these are manipulated into something that Dot may create a desirable output image of. At a high level, program sequence can be viewed sequentially (predictably from one class to the next), but the Manager will serve as an intermediary between classes. For readability purposes, the Use Case Diagram does not include this detail.
-  * Use Case: User gives single file argument to program through command line. Configurator accepts this.
-  * Use Case: User gives directory argument to program through command line. Configurator accepts this.
-  * Use Case: Configurator gives a file path to the Reader.
-  * Use Case: Reader reads the .dot file(s) at the file path and provides the file contents to Parser.
-  * Use Case: The Parser creates graph objects from the file contents, and removes and adds connections as needed.
-  * Use Case: The final graph objects are provided to the Writer.
-  * Use Case: The Writer writes a file which Dot can create a visual image of as output.
+Notably, our program does not have a variety of actors, only the general user provides a value through the command line to the program. This command line argument provides either a single .dot file or a directory containing .dot files. Internally, these are manipulated into something that Dot may create a desirable output image of. At a high level, program sequence can be viewed sequentially (predictably from one class to the next), but the Manager will serve as an intermediary between classes. All of the classes in this program are explained in detail in the System Design Document. For readability purposes, the Use Case Diagram does not include this detail.
+  * Use Case 1: User gives single file argument to program through command line. Configurator accepts this.
+  * Use Case 2: User gives directory argument to program through command line. Configurator accepts this.
+  * Use Case 3: Configurator gives a file path to the Reader.
+  * Use Case 4: Reader reads the .dot file(s) at the file path and provides the file contents to Parser.
+  * Use Case 5: The Parser creates graph objects from the file contents, and removes and adds connections as needed.
+  * Use Case 6: The final graph objects are provided to the Writer.
+  * Use Case 7: The Writer writes a file which Dot can create a visual image of as output.
 
 ### Section 3: Specific Requirements
 #### 3.1 Functional Requirements
