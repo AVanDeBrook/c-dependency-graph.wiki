@@ -10,6 +10,7 @@
 |    :----:   |    :----:   |
 | 1.0      | 10.1.20      |
 | 2.0      | 10.22.20      |
+| 3.0      | 11.29.20      |
 
 ## ***Table of Contents***
 [**1. Introduction**](#1-introduction)
@@ -62,13 +63,11 @@ A future contingencies is the addition of a graphical user interface (GUI). A GU
 This System Design Document is organized into six sections, including this introduction section. Following this, the document will go over the system architecture, the human-machine interface, the software and internal communications design, external interfaces, and the system integrity controls.
 
 ### 1.4 Project References
-  * Product Vision Statement
-  * System Requirements Specification
+  * System Requirements Specification Document
   * DOT Language Grammar (https://www.graphviz.org/doc/info/lang.html)
 
 ### 1.5 Glossary
-  * .dot - . template files created by Microsoft Word to have pre-formatted settings for generation of further DOC or DOCX files
-  * Dot - a graph generator, a tool for processing text files with the .dot extension and converting them to PDF images
+  * Dot - a graph generator, a tool for processing text files with the .dot extension and converting them to images
   * Doxygen - a documentation generator, a tool for writing software reference documentation
   * PNG - portable network graphic
 
