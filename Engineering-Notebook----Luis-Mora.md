@@ -1,5 +1,5 @@
 # Engineering Notebook -- Luis Mora
-# 11/23/20 - 
+# 11/23/20 - 11/29/2020
  * coded solution to solve trim internal nodes bug and repetitive edges bug
  * helped aaron solve more bugs
  * working on documentation
