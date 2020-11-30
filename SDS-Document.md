@@ -1,4 +1,5 @@
-# **System Design Document** For Dependency Graph
+# System Design Document
+## Dependency Graph - CS490 - Fall 2020
 
 ### ***Team Members:***
 * **Aaron Van De Brook**
