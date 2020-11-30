@@ -344,12 +344,10 @@ Notably, our program does not have a variety of actors, only the general user pr
 * [Abstract Program Flowchart](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Abstract-Program-Flowchart)
   * Lays out the basic structure of the main method
 * [Dot Language Notes](https://github.com/AVanDeBrook/c-dependency-graph/wiki/The-DOT-Language-Notes)
-  * Important for designing the parser and creating an example format for the graphs
-* [Parser Design](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Parser-Design)
-  * Lays out at least a basic design for the parser
-  * The parsers design will have an influence on the design of other classes such as Reader and Manipulator as well as the Manager
-  * Parser is complex and easy to screw up, so having a detailed and thorough design will prevent future pains
-* [Dot Language Notes](https://github.com/AVanDeBrook/c-dependency-graph/wiki/The-DOT-Language-Notes)
   * Formal language definition of dot
   * Influences the design of the parser and writer, both need to conform to Dot's language specification
+* [Parser Design](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Parser-Design)
+  * Lays out the initial basic design for the parser
+  * The parsers design will have an influence on the design of other classes such as Reader and Manipulator as well as the Manager
+  * Parser is complex and easy to mess up, so having a detailed and thorough design will prevent future issues
 
