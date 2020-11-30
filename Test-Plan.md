@@ -80,29 +80,25 @@ This traceability matrix is a tool for tracing requirements to test cases and vi
 
 | Requirement | Test Case |
 | ----------- | --------- |
-| FR1 | 1.1, 2.1
-| FR2 | 
-| FR3 | 
-| FR4 | 
-| FR5 | 
-| FR6 | 
-| FR7 | 
-| FR8 | 
-| FR9 | 
-| IR1 | 
-| IR2 | 
-| PER1 | 
-| PER2  | 
-| UHR1 | 
-| UHR2 | 
-| UHR3 | 
-| DoR1 | 
-| DR1 | 
-| DR2 | 
-| RR1 | 
-| SR1 | 
-| SR2 | 
-| QA1 | 
+| FR1 | 1.1, 2.1, 5.1 |
+| FR2 | 1.2, 2.2, 5.1 |
+| FR3 | 1.2 | 
+| FR4 | 1.5 |
+| FR5 | 1.5 |
+| FR6 | 4.6 |
+| FR7 | 4.3, 4.4, 4.5 |
+| FR9 | 5.2 |
+| IR1 | 1.1, 1.2, 1.3, 1.4, 1.5 |
+| IR2 | 4.4, 4.5, 4.6, 4.7, 5.2 |
+| UHR1 | 1.3 |
+| UHR2 | 2.3 |
+| UHR3 | 2.4 |
+| DoR1 | 6.1 |
+| DR1 | 4.1, 4.2, 4.3 |
+| DR2 | 5.1 |
+| SR1 | 6.2 |
+| SR2 | 2.1, 2.2 |
+| QA1 | 2.1, 2.2 |
 
 ### 6. Environment
 The testing consists mainly of two methods: Manual and Junit. Manual testing is done by running the program through the user interface (command line) and visually inspecting and verifying results. The Junit testing environment is handled by Gradle.
