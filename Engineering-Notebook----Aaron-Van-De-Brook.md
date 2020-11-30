@@ -1,6 +1,10 @@
 # Engineering Notebook
 ## Specific Events
 
+### 11/30
+* Finalized last changes to the last two open issues
+* Added styling to graph templates to make the images easier to read
+
 ### 11/24 - Standup
 * Did: System to automatically run dot on the graph, fixed some bugs that were showing up in the graph
 * Doing: Filtering logic, graph styling
