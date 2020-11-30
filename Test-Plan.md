@@ -48,17 +48,38 @@ The objective of these tests are to ensure that each element of the component me
 The execution plan that follows details the test cases to be executed. The Execution plan ensures that all of the requirements are covered, as well as accommodate some changes if necessary. All of the test cases are arranged in a logical order depending upon their inter dependency. Because the modules of this program are in a sequential flow, the tests also often require sequential completion.
 
 | Module | No. | Test Case Description | Action/Input | Expected Response |
-| ----- | ----------------- |
-| Config | 1.1 | Use the -s command line argument | Command line -> -s \<path> | Graph Image |
-| Config | 1.1 | Use the -s command line argument | Command line -> -s \<path> | Graph Image |
-
+| ------ | ---- | -------------------- | ------------ | ----------------- |
+| Config | 1.1 | Use the -s command line argument | Command line -> -s \<path> | Graph image |
+| Config | 1.2 | Use the -d command line argument | Command line -> -d \<path> | Graph image |
+| Config | 1.3 | Use the -h command line argument | Command line -> -h \<path> | Help menu |
+| Config | 1.4 | Use the -v command line argument | Command line -> -v \<path> | Log level is set |
+| Config | 1.5 | Use the -o command line argument | Command line -> -o \<path> | Specific output file |
+| Reader | 2.1 | Process single file | Command line -> -s \<path> | Returns string |
+| Reader | 2.2 | Process directory | Command line -> -d \<path> | Returns strings |
+| Reader | 2.3 | Attempt bad file path | Command line -> -s \<path> | Alert user |
+| Reader | 2.4 | Attempt bad directory | Command line -> -d \<path> | Alert user |
+| Lexer | 3.1 | Create digraph definition token | Input file line to Lexer | Output token |
+| Lexer | 3.2 | Create node statement token | Input file line to Lexer | Output token |
+| Lexer | 3.3 | Create edge statement token | Input file line to Lexer | Output token |
+| Lexer | 3.4 | Ignore other lines | Input file line to Lexer | Output token |
+| Parser | 4.1 | Turn node token into Node object | Input token to Parser | Output graph object |
+| Parser | 4.2 | Turn module token into Module object | Input token to Parser | Output graph object |
+| Parser | 4.3 | Turn edge token into Edge object | Input token to Parser | Output graph object |
+| Parser | 4.4 | Check grouping of Nodes into Modules | Run program on directory | Output graph image shows grouping |
+| Parser | 4.5 | Check removal of internal connections | List of graph files | Output graph image shows no connections in a module |
+| Parser | 4.6 | Check grouping of private/public functions | List of graphs/list of nodes | Output graph image shows grouping |
+| Parser | 4.7 | Check removal of duplicate nodes | List of graph files | Internally checked |
+| Writer | 5.1 | Check writing of Dot file | Input list of Modules, Edges | DOT file |
+| Writer | 5.2 | View generation of graph image | Input list of Modules, Edges. Call draw graph function | Image file (e.g. PNG or JPG) |
+| Misc | 6.1 | View JavaDoc | Access JavaDoc page | Accessible and complete |
+| Misc | 6.2 | View logger levels | Command line -> -s \<0-4>, run program on files | Command line output varies |
 	
 ### 5. Traceability Matrix & Defect Tracking
 #### 5.1 Traceability Matrix
 This traceability matrix is a tool for tracing requirements to test cases and vice versa. For details related to the listed requirement, refer to the C Dependency Graph System Requirements Specification. For details related to the listed test case, refer to Section 4, Execution Plan.
 
 | Requirement | Test Case |
-
+| ----------- | --------- |
 
 
 ### 6. Environment
