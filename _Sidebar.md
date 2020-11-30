@@ -9,9 +9,6 @@
 * Design
   * [Abstract Program Flowchart](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Abstract-Program-Flowchart)
   * [Parser Design](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Parser-Design)
-  * [Program Flow](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Program-Flow-Design)
-* Meetings
-  * [Recordings](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Meeting-Recordings)
 * Notes
   * [DOT Language](https://github.com/AVanDeBrook/c-dependency-graph/wiki/The-DOT-Language-Notes)
   * [Long Term Notes](https://github.com/AVanDeBrook/c-dependecy-graph/wiki/Long-Term-Notes)
