@@ -11,6 +11,6 @@ Test-driven development (TDD) has been used widely to improve the quality for so
 * **Scrum Master:** [Corrina Del Greco](https://github.com/corrinadelgreco)
 * **Team Members:**
   * [Aaron Van De Brook](https://github.com/AVanDeBrook)
-  * [Samantha Shultz](https://github.com/samanthacombs)
-  * [Luis Mora](https://github.com/spoofaloof)
   * [Corrina Del Greco](https://github.com/corrinadelgreco)
+  * [Luis Mora](https://github.com/spoofaloof)
+  * [Samantha Shultz](https://github.com/samanthacombs)
