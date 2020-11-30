@@ -5,6 +5,7 @@
  * working on documentation
     * worked on SRS and SDS revision
     * working on paper
+ * will continue working on paper
 ## 11/9/20 - 11/20/20
  * Implemented the -L functionality for the configurator
    * used a filehandler 
