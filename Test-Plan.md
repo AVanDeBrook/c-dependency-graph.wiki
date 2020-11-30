@@ -20,7 +20,7 @@ This document is a test plan for C Dependency Graph System Testing, produced by 
 * Supports the intended business functions and achieves the required standards.
 * Satisfies the Entrance Criteria for User Acceptance Testing.
 
-### 2 Functional Scope
+### 2. Functional Scope
 Refer to the detailed module diagrams in Appendix C of the C Dependency Graph Software Design Specification. The Modules within scope of testing for the C Dependency Graph System Testing are mentioned in the document attached in the following path:
 * Configurator
 * Reader
