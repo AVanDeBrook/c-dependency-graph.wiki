@@ -74,7 +74,7 @@ Notably, our program does not have a variety of actors, only the general user pr
 | No.      | FR1 |
 | ----- | ----------------- |
 | Statement      | The user shall provide a single Dot file for the system to create a graph image for       |
-| Source   | The Development Team        |
+| Source   | The Customer        |
 | Dependency   | None        |
 | Conflicts   | None        |
 | Supporting Material   | Use Case Diagram        |
@@ -85,7 +85,7 @@ Notably, our program does not have a variety of actors, only the general user pr
 | No.      | FR2 |
 | ----- | ----------------- |
 | Statement      | The user shall provide a directory containing Dot file(s) for the system to create a single graph image for       |
-| Source   | The Development Team        |
+| Source   | The Customer        |
 | Dependency   | None        |
 | Conflicts   | None        |
 | Supporting Material   | Use Case Diagram        |
@@ -139,6 +139,17 @@ Notably, our program does not have a variety of actors, only the general user pr
 
 | No.      | FR7 |
 | ----- | ----------------- |
+| Statement      | The program shall not show dependencies between functions within a module      |
+| Source   | The Customer        |
+| Dependency   | None        |
+| Conflicts   | None        |
+| Supporting Material   | None        |
+| Evaluation Method   | View output graph         |
+| Revision History   | Created version 3.0        |
+| Where to Implement   | Parser        |
+
+| No.      | FR8 |
+| ----- | ----------------- |
 | Statement      | The program shall not have global variables       |
 | Source   | The Customer        |
 | Dependency   | None        |
@@ -148,7 +159,7 @@ Notably, our program does not have a variety of actors, only the general user pr
 | Revision History   | Created version 1.0, revised version 3.0      |
 | Where to Implement   | All classes        |
 
-| No.      | FR8 |
+| No.      | FR9 |
 | ----- | ----------------- |
 | Statement      | The program shall output a dependency graph image       |
 | Source   | The Customer        |
