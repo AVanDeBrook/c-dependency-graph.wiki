@@ -1,8 +1,5 @@
 # System Requirements Specification
-### Dependency Graph
-### CS490, Fall 2020
-
-**_Team Name:_ The Configurators** 
+## Dependency Graph - CS490 - Fall 2020
 
 ***Team Members:***
 * **Aaron Van De Brook**
