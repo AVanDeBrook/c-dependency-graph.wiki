@@ -21,13 +21,12 @@ This document is a test plan for C Dependency Graph System Testing, produced by 
 * Satisfies the Entrance Criteria for User Acceptance Testing.
 
 ### 2 Functional Scope
-The Modules within scope of testing for the C Dependency Graph System Testing are mentioned in the document attached in the following path:
+Refer to the detailed module diagrams in Appendix C of the C Dependency Graph Software Design Specification. The Modules within scope of testing for the C Dependency Graph System Testing are mentioned in the document attached in the following path:
 * Configurator
 * Reader
 * Lexer
 * Parser
 * Writer
-Refer to the detailed module diagrams in Appendix C of the C Dependency Graph Software Design Specification.
 
 ### 3. Overall Strategy and Approach
 #### 3.1 Testing Strategy
@@ -48,14 +47,18 @@ The objective of these tests are to ensure that each element of the component me
 ### 4. Execution Plan 
 The execution plan that follows details the test cases to be executed. The Execution plan ensures that all of the requirements are covered, as well as accommodate some changes if necessary. All of the test cases are arranged in a logical order depending upon their inter dependency. Because the modules of this program are in a sequential flow, the tests also often require sequential completion.
 
-| Module | No. | Test Case Description | Action/Input | Expected Response | Config |
-TODO
+| Module | No. | Test Case Description | Action/Input | Expected Response |
+| ----- | ----------------- |
+| Config | 1.1 | Use the -s command line argument | Command line -> -s \<path> | Graph Image |
+| Config | 1.1 | Use the -s command line argument | Command line -> -s \<path> | Graph Image |
+
 	
 ### 5. Traceability Matrix & Defect Tracking
 #### 5.1 Traceability Matrix
 This traceability matrix is a tool for tracing requirements to test cases and vice versa. For details related to the listed requirement, refer to the C Dependency Graph System Requirements Specification. For details related to the listed test case, refer to Section 4, Execution Plan.
 
 | Requirement | Test Case |
+
 
 
 ### 6. Environment
