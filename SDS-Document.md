@@ -87,12 +87,13 @@ Since there is no need for user input between the input and output stages of the
 The user will use command line arguments to control the program. A -h command will invoke a help menu for the user to view the various accepted inputs. These include: inputting the level at which the program should log, inputting values for the output files, and most importantly, inputting a single Dot file or a directory location containing Dot files. If the Dot files exist and are valid the program will run through the sequence to produce an output image of the dependency graph. The syntax for the command line arguments are:
 
 | Flag | Description | Usage |
+| - | - | - |
 | -h | Print the help menu | -h |
-| -s | Process a single file | -s < file path with extension .dot> |
-| -d | Process a directory | -d < directory path> |
-| -v | Set logging verbosity | -v < 0-3> |
-| -L | Set logger output file | -L < file path>" |
-| -o | Name program output\t-o <name>" |
+| -s | Process a single file | -s \<file path with extension .dot> |
+| -d | Process a directory | -d \<directory path> |
+| -v | Set logging verbosity | -v \<0-3> |
+| -L | Set logger output file | -L \<file path> |
+| -o | Name program output | -o \<name>" |
 
 ### 3.2 Outputs
 The program will write a text file formatted according to the Dot language specification (see Appendix A). That file will then be processed by Dot and converted into an image file, which is a graphical representation of dependencies between the graphs that were input as pre-existing Dot files. The generated image will conform to the format seen in Appendix B.
