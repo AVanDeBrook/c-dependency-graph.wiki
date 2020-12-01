@@ -1,5 +1,39 @@
 # Engineering Notebook -- Corrina Del Greco
 
+### 11/30/2020
+* For SRS, SDS, and the test plan:
+   * Reread and corrected unclear language
+   * Fixed inconsistencies in usage of Dot/.dot/DOT
+      * For future reference: .dot only when talking about the file extension, Dot otherwise. (Yeah, Dot is for both the language and the tool)
+   * Fixed issue where markdown wouldn't let us write text like \<this>
+      * Use the escape character \ before the <
+   * Copied and pasted wikis into Google docs
+      * Easiest way to maintain formatting from the wiki but get a .docx version
+   * Added numbered captions to figures
+   * Table formatting got messed up when converting to .docx
+      * Add line width
+      * Remove spaces after paragraphs
+      * Adjust width of columns
+* SDS only changes:
+   * Replaced old guide to the command line input in 3.1 with our program's help menu in table form
+* SRS only changes:
+   * Made a new Use Case Diagram with Sam
+      * Sought feedback from Tayler King (product owner):
+         * Put "includes" on all of the arrows that did not already have "\<\<extends>>"
+         * There should be no relationships between the circles (assuming our type of arrow was the wrong type)
+         * What is in the circles are the use cases (actions) that we should be describing below
+      * Added circles for new command line options (setting output file, setting logging verbosity level)
+      * Rewrote use cases so that there's one for each circle
+    * Wrote new requirements
+      * FR3, FR4, FR5, SR1, 
+      * Seems a little counterintuitive to write reqs that are already met, should have wrote them when we wrote the stories
+    * Rewrote wording of some requirements, mostly in the statement and evaluation method
+    * Replaced revision history TBDs with created version 1.0, revised version 3.0
+* Test plan only changes:
+   * Converted test plan from Google doc to wiki
+   * Rewrote entire traceability matrix table to apply to new requirements
+* Approved Aaron's PR's
+
 ### 11/24/2020
 * Reviewed Aaron's PRs
 * Made a plan with the team to work on documentation
