@@ -56,14 +56,15 @@ Jianhua Liu: Customer plans to use the system to assist in cleaning up personal 
 #### Use Case Diagram
 ![Use Case Diagram](https://github.com/AVanDeBrook/c-dependency-graph/blob/master/wiki/images/UseCaseDiagram.png)
 #### Use Case Descriptions
-Notably, our program does not have a variety of actors, only the general user provides a value through the command line to the program. This command line argument provides either a single Dot file or a directory containing Dot files. Internally, these are manipulated into something that Dot may create a desirable output image of. At a high level, program sequence can be viewed sequentially (predictably from one class to the next), but the Manager will serve as an intermediary between classes. All of the classes in this program are explained in detail in the System Design Document. For readability purposes, the Use Case Diagram does not include the manager.
-  * Use Case 1: User gives single file argument to program through command line. Configurator accepts this.
-  * Use Case 2: User gives directory argument to program through command line. Configurator accepts this.
-  * Use Case 3: Configurator gives a path to the Reader.
-  * Use Case 4: Reader reads the Dot file(s) found at the file path and provides the file contents to Parser.
-  * Use Case 5: The Parser creates graph objects from the file contents, and removes and adds connections as needed.
-  * Use Case 6: The final graph objects are provided to the Writer.
-  * Use Case 7: The Writer writes a file which Dot can create a visual image of as output.
+Notably, our program does not have a variety of actors, only the general user provides a value through the command line to the program. This command line argument provides either a single Dot file or a directory containing Dot files. Internally, these are manipulated into something that Dot may create a desirable output image of. At a high level, program sequence can be viewed sequentially (predictably from one class to the next). All of the classes mentioned below (Reader, Parser, Lexer, Writer) are explained in detail in the System Design Document.
+  * Use Case 1: The user gives a file path to the program through the command line and it is processed.
+  * Use Case 2: The Reader reads the Dot file(s) found at the path and provides the file contents to Parser.
+  * Use Case 3: The Parser creates graph objects from the file contents, and removes and adds connections as needed.
+  * Use Case 4: The Lexer assists the Parser by tokenizing lines of the file.
+  * Use Case 5: The Writer uses the final graph objects to write new Dot file(s).
+  * Use Case 6: Dot outputs a visual image as output using the new Dot file(s).
+  * Use Case 7: The user sets the verbosity level of the program's logging output.
+  * Use Case 8: The user sets the name/destination for the output image file.
 
 ### Section 3: Specific Requirements
 #### 3.1 Functional Requirements
