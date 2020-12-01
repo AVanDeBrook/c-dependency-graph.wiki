@@ -16,7 +16,6 @@
 ***Contents of this Document***
 * [**Introduction**](#section-1-introduction)
   * [System to be Produced](#system-to-be-produced)
-  * [Applicable Standards](#applicable-standards)
 * [**Definitions, Acronyms, and Abbreviations**](#definitions-acronyms-and-abbreviations)
 * [**Product Overview**](#section-2-product-overview)
   * [Assumptions](#assumptions)
@@ -38,8 +37,6 @@
 ### Section 1: Introduction
 #### System to be Produced
 The system has the capability to create visual representations of the dependencies between modules, to assist in reducing the amount of work necessary to refactor modules. The system shall generate dependency graphs based on Graphviz dot file(s). Doxygen can generate call graphs of a project, but these call graphs can be quite large depending on the project. Our system will take the text representations of these call graphs and construct simplified dependency graphs. The simplified graphs will include the module for which the functions belong to, and they will separate functions between public and private.
-#### Applicable Standards
-None
 ### Definitions, Acronyms, and Abbreviations
   * Doxygen - A tool for generating software reference documentation, used to generate Dot file(s) from a project for the system to use
   * Dot - A software language to describe directed graphs
