@@ -1,5 +1,3 @@
-NOTE: Page is in need of updating to reflect new design changes
-
 # Parser Design
 * If we want a fully functional parser we'll need a parser/lexer system.
 * For each graph:
