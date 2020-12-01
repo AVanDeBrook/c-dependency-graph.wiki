@@ -13,6 +13,18 @@
 * Finding the line between class/real life Scrum procedures
 * My Eclipse not allowing me to use Junit 5 API
 ## Calendar Events
+### 11/30/20
+* SRS is complete 
+  * Worked with whole team to finish editing/adding more information
+* SDS is complete
+  * Worked with Corrina to finish this
+  * Aaron edited the graphs to add missing branch conditions
+* Test Plan is complete
+  * Corrina added it to the git
+  * Wasn't a whole lot of edits to make 
+* Paper is not complete
+  * Need to work with team more to finish content and editing
+  * This was not a requirement to finish the sprint, so we will continue working on it through the semester
 ### 11/24/20
 * Created a V2 of the Test Plan
    * Used the feedback provided and made the minor changes
