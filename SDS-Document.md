@@ -64,22 +64,21 @@ A future contingency is the addition of a graphical user interface (GUI). A GUI 
 This System Design Document is organized into six sections, including this introduction section. Following this, the document will go over the system architecture, the human-machine interface, the software and internal communications design, external interfaces, and the system integrity controls.
 
 ### 1.4 Project References
-  * System Requirements Specification Document
+  * System Requirements Specification Document (https://github.com/AVanDeBrook/c-dependency-graph/wiki/SRS-Document)
   * Dot Language Grammar (https://www.graphviz.org/doc/info/lang.html)
 
 ### 1.5 Glossary
   * .dot - The extension for a Dot file
   * Dot - A software language to describe directed graphs, also the name of the tool that converts Dot files into images
   * Doxygen - A tool for generating software reference documentation, used to generate Dot file(s) from a project for the system to use
-  * PNG - portable network graphic
 
 ## ***2. System Architecture*** 
 The system is able to take in applicable Dot files to understand the relationship between modules. Dot files are produced by Doxygen and are textual representations of a directed graph. Once the Dot files are processed by the system, the system can then develop a dependency graph for the user to better understand the relationships within their system.
 
 ### 2.1 System Software Architecture
-This system is programmed in Java and has various classes. The Manager class acts as a kick off point and an intermediary that passes along necessary data for lower classes to handle. The Configurator class takes in the command line arguments, which set how the program will run. This includes the output, logging, and providing the location of the input Dot files. The Configurator then passes the location of the Dot files to the Reader class, which validates that they have an extension of .dot and converts their contents into strings which are added to a list. The Parser class then processes this list to determine the relationships between graph attributes and create objects to represent them. The Lexer is a helper class that assists the Parser by tokenizing each line of a Dot file. The resultant graph objects are then given to the Writer class, which will output the new Dot files that will be used to create the images of the dependency graph.
+This system is programmed in Java and has various classes (see Section 4 for a chart of all the classes and a description of their relationships). The Manager class acts as a kick off point and an intermediary that passes along necessary data for lower classes to handle. The Configurator class takes in the command line arguments, which set how the program will run. This includes the output, logging, and providing the location of the input Dot files. The Configurator then passes the location of the Dot files to the Reader class, which validates that they have an extension of .dot and converts their contents into strings which are added to a list. The Parser class then processes this list to determine the relationships between graph attributes and create objects to represent them. The Lexer is a helper class that assists the Parser by tokenizing each line of a Dot file. The resultant graph objects are then given to the Writer class, which will output the new Dot files that will be used to create the images of the dependency graph.
 ### 2.2 Internal Communications Architecture
-At a high level, the program sequence can be viewed sequentially (predictably from one class to the next), aside from the Manager serving as an intermediary between multiple classes. When the program is run, each class depends on the class before it to have run because it provides information needed for the next step. The system's module diagrams can be referenced in Appendix C below.
+At a high level, the program sequence can be viewed sequentially (predictably from one class to the next), aside from the Manager serving as an intermediary between multiple classes. When the program is run, each class depends on the class before it to have run because it provides information needed for the next step. See Appendix C for the many detailed diagrams illustrating the system's modules and their functions.
 
 ## ***3. Human-Machine Interface***
 Since there is no need for user input between the input and output stages of the program, the user will interact with the program through the command line. There will be a well-defined list and format of arguments that can be passed to and processed by the program, which are detailed below.
@@ -101,13 +100,13 @@ The program will write a text file formatted according to the Dot language speci
 ## ***4. Detailed Design***
 
 ### 4.1 Software Detailed Design
-At a high level, the program flow can be viewed sequentially, meaning from one module to the next in a predictable sequence. Each module serves to perform some kind of transformation which gets the input, Dot file(s), closer to the desired output, an image of a graph.
-  * ***Manager*** --- The Manager will serve as an intermediary between the other modules. For the most part, they do not pass information to each other. Instead they give it to the Manager which will provide it to the next class in the sequence.
-  * ***Configurator*** --- This is the first module in the sequence. Here, the command-line arguments from the user are used to determine the location of a single Dot file or directory containing Dot files. A string containing either the file path or directory is passed (through the Manager) to the Reader. The arguments can also be used to save user-named log files, set verbosity levels of logging, set a name for the output graph file, or print out help instructions.
-  * ***Reader*** --- If a single Dot file’s path is received, that file is read. If a directory is received, every file determined to be a Dot file in that directory is read. A file's contents are converted to a string. A file to a string is a one-to-one relationship. These strings are collected into a list and passed (through the Manager) to the Parser.
-  * ***Lexer*** --- The Lexer class is a helper for the Parser. It takes in a single line from a Dot file and interprets it as a specific type of token (we call this action to "tokenize"). Tokens can be viewed as key value pairs, where the key is a type determined by the Lexer (i.e. node, edge) and the value is where the Lexer stores the rest of the string. The Parser uses the token type to know how to handle the string.
-  * ***Parser*** --- The Parser module receives a list of strings, where each string represents the contents of one Dot file. In this case, to parse means to use the string to create objects which represent the connections, modules, and nodes. Only one string (file) will be parsed at a time. The Parser will loop through the list of strings to parse them one by one and collect the resultant graph objects. It will also remove connections within the same module.
-  * ***Writer*** --- The writer takes the final modified graph objects and writes a file in the Dot language which Dot can create a visual image of. This is the output to the user.
+At a high level, the program flow can be viewed sequentially, meaning from one module to the next in a predictable sequence. Each module serves to perform some kind of transformation which gets the input, Dot file(s), closer to the desired output, an image of a graph. The following text includes descriptions of each class and their relationships with one another, as well as a table showing the input and output for each class.
+  * ***Manager:*** The Manager will serve as an intermediary between the other modules. For the most part, they do not pass information to each other. Instead they give it to the Manager which will provide it to the next class in the sequence.
+  * ***Configurator:*** This is the first module in the sequence. Here, the command-line arguments from the user are used to determine the location of a single Dot file or directory containing Dot files. A string containing either the file path or directory is passed (through the Manager) to the Reader. The arguments can also be used to save user-named log files, set verbosity levels of logging, set a name for the output graph file, or print out help instructions.
+  * ***Reader:*** If a single Dot file’s path is received, that file is read. If a directory is received, every file determined to be a Dot file in that directory is read. A file's contents are converted to a string. A file to a string is a one-to-one relationship. These strings are collected into a list and passed (through the Manager) to the Parser.
+  * ***Lexer:*** The Lexer class is a helper for the Parser. It takes in a single line from a Dot file and interprets it as a specific type of token (we call this action to "tokenize"). Tokens can be viewed as key value pairs, where the key is a type determined by the Lexer (i.e. node, edge) and the value is where the Lexer stores the rest of the string. The Parser uses the token type to know how to handle the string.
+  * ***Parser:*** The Parser module receives a list of strings, where each string represents the contents of one Dot file. In this case, to parse means to use the string to create objects which represent the connections, modules, and nodes. Only one string (file) will be parsed at a time. The Parser will loop through the list of strings to parse them one by one and collect the resultant graph objects. It will also remove connections within the same module.
+  * ***Writer:*** The writer takes the final modified graph objects and writes a file in the Dot language which Dot can create a visual image of. This is the output to the user.
 
 | Module      | In | In Data     | Out     | Out Data     |
 |    :----:   |    :----:   |    :----:   |    :----:   |    :----:   |
@@ -126,8 +125,8 @@ The external interface, which is outside of the scope of the system, is the grap
 ### 5.1 Interface Architecture
 Dot is contained within its own binary file. The interactions of our program with the Dot API will be primarily through loading and running the Dot binary on the text file that Doxygen has generated to create an image.
 ### 5.2 Interface Detailed Design
-Input files must have a file extension of “dot” in order for the program to recognize them as input files. Additionally, input files must adhere to the dot language syntax in order to be processed correctly by the system's parser.
-Errors detected by the program will result in exceptions raised in their respective modules and handled by the main statement in the Manager module. If, for whatever reason, the error cannot be reconciled by the Manager, the user will be alerted of the error, be provided with any additional error information, and the program will exit.
+Input files must have a file extension of .dot in order for the program to recognize them as input files. Additionally, input files must adhere to the dot language syntax in order to be processed correctly by the system's parser.
+Errors detected by the program will result in exceptions raised in their respective modules and handled by the main statement in the Manager module. If, for whatever reason, the error cannot be reconciled with, this will be reported as an issue for future handling.
 
 ## ***6. System Integrity Controls***
   * The system will make copies of the contents of files handled, and will never modify them directly. The only case in which the contents of a file are modified is upon the creation of the output file. Therefore integrity of data on the system does not need to be addressed.
@@ -138,6 +137,7 @@ Errors detected by the program will result in exceptions raised in their respect
 The formal specification of the Dot Language can be found here: https://www.graphviz.org/doc/info/lang.html
 
 ## ***Appendix B: Manually Generated Graph***
+The following graph was generated manually, not by the system, in order to illustrate the intended output of the system.
 ![Manually Generated Graph!](https://github.com/AVanDeBrook/c-dependency-graph/blob/master/wiki/images/ManuallyGeneratedGraph.png)
 
 ## ***Appendix C: Module Diagrams***
