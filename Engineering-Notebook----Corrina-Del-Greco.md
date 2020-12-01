@@ -18,20 +18,20 @@
    * Replaced old guide to the command line input in 3.1 with our program's help menu in table form
 * SRS only changes:
    * Made a new Use Case Diagram with Sam
-      * Sought feedback from Tayler King (product owner):
+      * Got feedback from Tayler King (product owner):
          * Put "includes" on all of the arrows that did not already have "\<\<extends>>"
-         * There should be no relationships between the circles (assuming our type of arrow was the wrong type)
+         * There should be no relationships between the circles (we're assuming that means the type of arrow was the wrong)
          * What is in the circles are the use cases (actions) that we should be describing below
       * Added circles for new command line options (setting output file, setting logging verbosity level)
       * Rewrote use cases so that there's one for each circle
     * Wrote new requirements
-      * FR3, FR4, FR5, SR1, 
+      * FR3, FR4, FR5, SR1
       * Seems a little counterintuitive to write reqs that are already met, should have wrote them when we wrote the stories
-    * Rewrote wording of some requirements, mostly in the statement and evaluation method
-    * Replaced revision history TBDs with created version 1.0, revised version 3.0
+    * Rewrote wording of requirements, mostly in the statement and evaluation method
+    * Replaced revision history TBDs with created version #, revised version #
 * Test plan only changes:
    * Converted test plan from Google doc to wiki
-   * Rewrote entire traceability matrix table to apply to new requirements
+   * Started over on traceability matrix table so that it applies to new requirements
 * Approved Aaron's PR's
 
 ### 11/24/2020
