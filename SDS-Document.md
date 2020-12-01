@@ -112,9 +112,9 @@ At a high level, the program flow can be viewed sequentially, meaning from one m
 | Module      | In | In Data     | Out     | Out Data     |
 |    :----:   |    :----:   |    :----:   |    :----:   |    :----:   |
 | Configurator      | Command line argument       | Args   | Location of Dot file(s)    | String    |
-| Reader      | Location of Dot file(s)       | String   | Content of file(s)    | List< String>    |
+| Reader      | Location of Dot file(s)       | String   | Content of file(s)    | List\<String>    |
 | Lexer      | Line from a file       | String   | Token    | Object    |
-| Parser      | Content of files(s)       | List< String>   | Graph Objects    | Objects    |
+| Parser      | Content of files(s)       | List\<String>   | Graph Objects    | Objects    |
 | Writer      | The final collection of graph objects       | Objects   | File for Dot to create image   | File    |
 * Note: "Objects" refers to developer created Java objects representing needed attributes of the graph (node, edge, etc).
 
