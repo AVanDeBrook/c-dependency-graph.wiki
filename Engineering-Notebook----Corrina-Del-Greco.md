@@ -33,6 +33,10 @@
    * Converted test plan from Google doc to wiki
    * Started over on traceability matrix table so that it applies to new requirements
 * Approved Aaron's PR's
+* Forgot to pull Aaron's last commit into my branch then pushed the document changes, big mess up. Recovered and reverted to Aaron's commit by doing this:
+`git reset --hard \<commit hash>`
+`git push -f origin \<the branch>`
+I do not recommend this, you have to make sure docs are backed up to desktop since this erases history
 
 ### 11/24/2020
 * Reviewed Aaron's PRs
