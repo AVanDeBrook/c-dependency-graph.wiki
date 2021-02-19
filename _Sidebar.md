@@ -1,6 +1,6 @@
 * Documentation
-  * [SDS Document](https://github.com/AVanDeBrook/c-dependency-graph/wiki/SDS-Document)
   * [SRS Document](https://github.com/AVanDeBrook/c-dependency-graph/wiki/SRS-Document)
+  * [SDD Document](https://github.com/AVanDeBrook/c-dependency-graph/wiki/SDS-Document)
   * [Test Plan Document](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Test-Plan)
 * Engineering Notebooks
   * [Aaron Van De Brook](https://github.com/AVanDeBrook/c-dependency-graph/wiki/Engineering-Notebook----Aaron-Van-De-Brook)
